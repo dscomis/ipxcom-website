@@ -33,7 +33,7 @@
   aspect-ratio: 1;
   transform: translate(-50%, -50%);
   border-radius: 50%;
-  background: linear-gradient(105deg, #06101b0d 15%, #07101999 95%), url('/manus-storage/2950538cae-earth_7d8fe936.jpg') center / cover;
+  background: linear-gradient(105deg, #06101b0d 15%, #07101999 95%), url('/media/2950538cae-earth_7d8fe936.jpg') center / cover;
   box-shadow: 0 0 45px #4fc3f730, inset -22px -8px 42px #020910b0;
   opacity: 1;
   pointer-events: none;
