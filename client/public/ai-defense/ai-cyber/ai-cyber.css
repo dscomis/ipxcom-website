@@ -1,0 +1,33 @@
+/* AI Cyber page (/ai-defense/ai-cyber/). Uses the site tokens from /styles.css. */
+.aic-head{background:radial-gradient(circle at 78% 18%,#123846 0,#0f1b23 34%,#0f1419 72%);padding:70px 0 34px}
+.aic-head h1{font-size:clamp(36px,5vw,64px);line-height:1.08;max-width:1000px;margin:0 0 18px}
+.aic-head p{max-width:760px;font-size:17px;color:#b8c8d2;margin:0}
+.aic-stage{padding:10px 0 70px}
+.aic-pic{position:relative;border:1px solid var(--line);overflow:hidden;box-shadow:0 24px 70px rgba(0,0,0,.5)}
+.aic-pic img{width:100%;height:auto}
+.aic-hot{position:absolute;top:89.2%;bottom:.6%;border:2px solid var(--c);background:color-mix(in srgb,var(--c) 10%,transparent);padding:0;border-radius:4px;transition:background .15s}
+.aic-hot:hover{background:color-mix(in srgb,var(--c) 26%,transparent)}
+.aic-hot[aria-selected=true]{background:color-mix(in srgb,var(--c) 32%,transparent);box-shadow:0 0 0 2px var(--c),0 0 18px var(--c)}
+.aic-hot::after{content:"";position:absolute;right:4px;top:4px;width:8px;height:8px;border-radius:50%;background:var(--c);animation:aic-pulse 2s ease-in-out infinite}
+@keyframes aic-pulse{50%{opacity:.25}}
+.aic-legend{display:flex;flex-wrap:wrap;gap:8px;padding:16px 0 0}
+.aic-legend button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1.5px solid var(--c);background:transparent;color:var(--white);font:500 11px var(--mono);letter-spacing:.6px;text-transform:uppercase}
+.aic-legend button::before{content:"";width:8px;height:8px;background:var(--c)}
+.aic-legend button:hover{background:color-mix(in srgb,var(--c) 18%,transparent)}
+.aic-legend button[aria-selected=true]{background:var(--c);color:#07131b}
+.aic-legend button[aria-selected=true]::before{background:#07131b}
+.aic-panel{margin-top:18px;background:#151f28;border:1px solid var(--line);border-top:3px solid var(--c);padding:clamp(22px,3vw,40px);scroll-margin-top:100px}
+.aic-panel h2{font-size:clamp(24px,3vw,36px);color:var(--c);margin-bottom:18px}
+.aic-panel h3{font-size:19px;margin:28px 0 12px}
+.aic-panel p,.aic-panel li{color:#b8c8d2;line-height:1.8;max-width:860px}
+.aic-panel ul{padding-left:20px}.aic-panel li::marker{color:var(--c)}
+.aic-panel b{color:var(--white)}
+.aic-panel a{color:var(--c)}
+.aic-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 32px}
+.aic-cols div{border-top:1px solid var(--line);padding-top:12px}
+.aic-cols b{display:block;font-family:var(--display);font-size:14px;letter-spacing:-.01em;margin-bottom:4px}
+.aic-cols span{color:var(--muted);font-size:14px;line-height:1.7}
+.aic-quote{border-left:3px solid var(--c);padding:4px 0 4px 14px;font-family:var(--mono);font-size:14px}
+[role=tabpanel][hidden]{display:none}
+@media(max-width:700px){.aic-legend{flex-wrap:nowrap;overflow-x:auto}.aic-legend button{flex:none}.aic-cols{grid-template-columns:1fr}.aic-hot::after{display:none}}
+@media(prefers-reduced-motion:reduce){.aic-hot,.aic-hot::after{animation:none;transition:none}}
