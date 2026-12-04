@@ -178,13 +178,13 @@ describe("approved IPXCOM globe site", () => {
     expect(root).toContain('controls=""');
     expect(root).toContain('playsinline=""');
     expect(root).toContain('preload="metadata"');
-    expect(root).toContain('poster="/manus-storage/ipxcom-intro-poster-20261113_ba67df88.jpg"');
+    expect(root).toContain('poster="/media/ipxcom-intro-poster-20261113_ba67df88.jpg"');
     for (const [lang, label] of [["en", "English"], ["es", "Español"], ["ar", "العربية"], ["ru", "Русский"], ["fr", "Français"], ["zh", "中文（简体）"]]) {
       expect(root).toContain(`srclang="${lang}"`);
       expect(root).toContain(`label="${label}"`);
       expect(root).toContain(`/intro/ipxcom-intro-en-${lang}-20261114.vtt`);
     }
-    expect(root).toContain('/manus-storage/ipxcom-intro-en-20261114_5429427b.mp4');
+    expect(root).toContain('/media/ipxcom-intro-en-20261114_5429427b.mp4');
     expect(root).toContain('/video-intro.js?v=intro-language-menu-20261120');
     expect(root).toContain('/i18n.js?v=flags-menu-20261120');
     expect(root).toContain("Select a language for narration and captions.");
@@ -289,12 +289,12 @@ describe("approved IPXCOM globe site", () => {
     expect(updateCss).toContain(".ai-slide-gallery");
   });
 
-  it("uses project-managed storage paths instead of portable binary asset paths", () => {
+  it("serves site media from the self-hosted /media/ folder", () => {
     const files = [root, globe, globeCss, updateCss, liveNetwork, liveNetworkCss, ...routes.map((route) => read(`${publicRoot}/${route}/index.html`))];
     for (const file of files) {
       expect(file).not.toMatch(/(?:\/telecom-assets|\/globe-assets)\//);
     }
-    expect(root).toContain("/manus-storage/");
+    expect(root).toContain("/media/");
   });
 
   it("connects the VSAT parent stop to its detail branch and the recovery overview", () => {
@@ -369,7 +369,7 @@ describe("approved IPXCOM globe site", () => {
     expect(liveNetwork).toContain("Recognized by Northrop Grumman as <a class=\"manpower-award-document-link\" href=\"/library/systems-integration-solutions-ipxcom-spartan.docx\"");
     expect(liveNetwork).toContain("System Integrator of the Year</a>, selected from a field of 3,000 companies.");
     expect(liveNetwork).toContain("IPXCOM built 248 Sites for the United Nations Nuclear Test Ban Treaty (CTBTO) VSAT, Starlink, 5G, Cisco, UPS Power");
-    expect(liveNetwork).toContain("/manus-storage/northrop-grumman-system-integrator-award-enhanced-v2_a75ece94.png");
+    expect(liveNetwork).toContain("/media/northrop-grumman-system-integrator-award-enhanced-v2_a75ece94.png");
     expect(liveNetwork).toContain("Open award image");
     expect(liveNetwork).toContain("award-lightbox-close");
     expect(liveNetwork).toContain("Return to Global Manpower");
@@ -401,7 +401,7 @@ describe("approved IPXCOM globe site", () => {
   });
 
   it("uses the exact Slide 8 field-technician montage and preserves its delivery link", () => {
-    expect(root).toContain('src="/manus-storage/slide8-field-technicians_e9eca5f9.png"');
+    expect(root).toContain('src="/media/slide8-field-technicians_e9eca5f9.png"');
     expect(root).toContain('alt="Field technicians servicing communications systems at desert, mountain, and industrial sites"');
     expect(root).not.toContain('41fd25f10b-field_4ab44f1b_7ab16563.webp');
     expect(root).toContain('Built to work.<br/><span>Supported to last.</span>');
@@ -417,7 +417,7 @@ describe("approved IPXCOM globe site", () => {
     expect(root).toContain('property="og:url"');
     expect(root).toContain('https://www.ipxcom.com/');
     expect(root).toContain('application/ld+json');
-    expect(root).toContain('https://www.ipxcom.com/manus-storage/b00cf9633f-hero_23add95d_90fdb100.webp');
+    expect(root).toContain('https://www.ipxcom.com/media/b00cf9633f-hero_23add95d_90fdb100.webp');
     expect(root).not.toContain('d2xsxph8kpxj0f.cloudfront.net');
     expect(robots).toContain('Sitemap: https://www.ipxcom.com/sitemap.xml');
     expect(robots).toContain('Disallow: /parcel111/');
