@@ -1,0 +1,13 @@
+{
+  "name": "ipxcom-website",
+  "project_id": "YN8Q6rhaLnbX2kFKG4vuZz",
+  "resource_uri": "manus-resource://manus-webdev/project/wdp_43e06bcfe7ed900dc1da7cf5",
+  "project_path_at_export": "/home/ubuntu/ipxcom-website",
+  "build_command": "pnpm run build",
+  "dev_command": "pnpm run dev",
+  "test_command": "pnpm test",
+  "runtime_port": 3000,
+  "capabilities": ["server", "database"],
+  "database": "Drizzle schema and migrations are included; live database records and DATABASE_URL are intentionally omitted.",
+  "secrets": "All secret values and credential-bearing project metadata are intentionally omitted."
+}

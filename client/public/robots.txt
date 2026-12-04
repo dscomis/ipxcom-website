@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /parcel111/
+Sitemap: https://www.ipxcom.com/sitemap.xml

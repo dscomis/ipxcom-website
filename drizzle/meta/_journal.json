@@ -1,0 +1,41 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1772504998948,
+      "tag": "0000_sloppy_shockwave",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1772505283575,
+      "tag": "0001_careless_scalphunter",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1774282501298,
+      "tag": "0002_shiny_bloodaxe",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1774810217133,
+      "tag": "0003_conscious_human_robot",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1774890146815,
+      "tag": "0004_sad_madrox",
+      "breakpoints": true
+    }
+  ]
+}

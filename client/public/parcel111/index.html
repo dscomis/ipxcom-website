@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Parcel 111 — Eminent Domain Counter-Offer Documents</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f0f4f8;
+      color: #1a2332;
+      min-height: 100vh;
+    }
+
+    /* ── Header ── */
+    .header {
+      background: linear-gradient(135deg, #0d2b4e 0%, #1a4a7a 60%, #0d2b4e 100%);
+      color: #fff;
+      padding: 40px 24px 36px;
+      text-align: center;
+      border-bottom: 4px solid #c8a84b;
+    }
+    .header .badge {
+      display: inline-block;
+      background: #c8a84b;
+      color: #0d2b4e;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 4px 14px;
+      border-radius: 20px;
+      margin-bottom: 16px;
+    }
+    .header h1 {
+      font-size: clamp(20px, 4vw, 32px);
+      font-weight: 700;
+      line-height: 1.25;
+      margin-bottom: 10px;
+    }
+    .header h1 span { color: #c8a84b; }
+    .header p {
+      font-size: 15px;
+      opacity: 0.85;
+      max-width: 600px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+
+    /* ── Meta strip ── */
+    .meta-strip {
+      background: #fff;
+      border-bottom: 1px solid #dde3ec;
+      padding: 14px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      justify-content: center;
+    }
+    .meta-item { font-size: 13px; color: #4a5568; }
+    .meta-item strong { color: #1a2332; }
+
+    /* ── Main ── */
+    .main {
+      max-width: 860px;
+      margin: 40px auto;
+      padding: 0 20px 60px;
+    }
+
+    /* ── Section heading ── */
+    .section-title {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #6b7a99;
+      margin-bottom: 16px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #dde3ec;
+    }
+
+    /* ── Document cards ── */
+    .doc-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 20px;
+      margin-bottom: 40px;
+    }
+    .doc-card {
+      background: #fff;
+      border: 1px solid #dde3ec;
+      border-radius: 10px;
+      padding: 24px 20px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+      transition: box-shadow 0.2s, transform 0.2s;
+    }
+    .doc-card:hover {
+      box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+      transform: translateY(-2px);
+    }
+    .doc-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+    }
+    .doc-icon.word  { background: #e8f0fe; }
+    .doc-icon.excel { background: #e6f4ea; }
+    .doc-card h3 {
+      font-size: 15px;
+      font-weight: 700;
+      color: #1a2332;
+      line-height: 1.3;
+    }
+    .doc-card p {
+      font-size: 13px;
+      color: #6b7a99;
+      line-height: 1.5;
+      flex: 1;
+    }
+    .doc-meta {
+      font-size: 11px;
+      color: #9aa5b8;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+    .btn-download {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #0d2b4e;
+      color: #fff;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 10px 18px;
+      border-radius: 6px;
+      margin-top: 4px;
+      transition: background 0.2s;
+    }
+    .btn-download:hover { background: #1a4a7a; }
+    .btn-download.gold {
+      background: #c8a84b;
+      color: #0d2b4e;
+    }
+    .btn-download.gold:hover { background: #b8943a; }
+
+    /* ── Counter-offer summary box ── */
+    .summary-box {
+      background: #fff;
+      border: 1px solid #dde3ec;
+      border-radius: 10px;
+      padding: 28px 24px;
+      margin-bottom: 40px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    }
+    .summary-box h2 {
+      font-size: 17px;
+      font-weight: 700;
+      color: #0d2b4e;
+      margin-bottom: 16px;
+    }
+    table.offer-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+    table.offer-table th {
+      background: #0d2b4e;
+      color: #fff;
+      padding: 9px 12px;
+      text-align: left;
+      font-weight: 600;
+    }
+    table.offer-table td {
+      padding: 9px 12px;
+      border-bottom: 1px solid #edf0f5;
+      color: #2d3748;
+    }
+    table.offer-table tr:last-child td {
+      background: #fef9ec;
+      font-weight: 700;
+      color: #0d2b4e;
+      border-bottom: none;
+    }
+    table.offer-table tr:nth-child(even) td { background: #f7f9fc; }
+    table.offer-table tr:last-child td { background: #fef9ec !important; }
+
+    .highlight-row td { background: #fff8e1 !important; font-weight: 700; }
+
+    /* ── Instructions ── */
+    .instructions {
+      background: #eef6ff;
+      border-left: 4px solid #3b82f6;
+      border-radius: 0 8px 8px 0;
+      padding: 16px 20px;
+      margin-bottom: 40px;
+      font-size: 13px;
+      line-height: 1.7;
+      color: #1e3a5f;
+    }
+    .instructions strong { color: #0d2b4e; }
+
+    /* ── Footer ── */
+    .footer {
+      text-align: center;
+      font-size: 12px;
+      color: #9aa5b8;
+      padding: 20px;
+      border-top: 1px solid #dde3ec;
+      margin-top: 20px;
+    }
+    .footer a { color: #3b82f6; text-decoration: none; }
+  </style>
+<script defer="" src="/i18n.js?v=flags-menu-20261120b"></script></head>
+<body>
+
+  <!-- Header -->
+  <div class="header">
+    <div class="badge">Confidential — Attorney-Client Use</div>
+    <h1>Parcel 111 — <span>Eminent Domain Counter-Offer</span><br>Document Package</h1>
+    <p>Woodlawn Road ROW Acquisition · St. Johns County, Florida<br>
+       Prepared for: Marty S. Young &amp; Dennis Comis · Parcel ID 084630-0000</p>
+  </div>
+
+  <!-- Meta strip -->
+  <div class="meta-strip">
+    <div class="meta-item"><strong>Property Address:</strong> 1601 Woodlawn Rd, St. Augustine, FL 32084</div>
+    <div class="meta-item"><strong>County Offer:</strong> $200,850</div>
+    <div class="meta-item"><strong>Counter-Offer Range:</strong> $280,932 – $381,000</div>
+    <div class="meta-item"><strong>Appraisal Date:</strong> August 28, 2025 (CBRE)</div>
+  </div>
+
+  <div class="main">
+
+    <!-- Instructions -->
+    <div class="instructions">
+      <strong>How to use these documents:</strong> Download all three files below and forward to your
+      eminent domain attorney. The <em>Attorney Brief</em> explains the full counter-offer strategy.
+      The <em>ISA Tree Valuation Spreadsheet</em> is Exhibit A — have an ISA Certified Arborist
+      review and sign it before submitting. The <em>Fee Waiver Letter</em> should be sent to
+      St. Johns County Growth Management after your attorney reviews it. Fill in the <strong>[Date]</strong>
+      field before sending the letter.
+    </div>
+
+    <!-- Document downloads -->
+    <div class="section-title">Documents — Click to Download</div>
+    <div class="doc-grid">
+
+      <div class="doc-card">
+        <div class="doc-icon word">📄</div>
+        <div class="doc-meta">WORD DOCUMENT · ATTORNEY BRIEF</div>
+        <h3>Eminent Domain Counter-Offer Brief</h3>
+        <p>Full counter-offer strategy: tree valuation deficiency ($64,620 delta), fencing/arborvitae
+           replacement, permit fee waivers, legal framework (FL §73.071 &amp; §73.092), and
+           recommended actions for counsel.</p>
+        <a class="btn-download gold"
+           href="https://d2xsxph8kpxj0f.cloudfront.net/310519663048247780/YN8Q6rhaLnbX2kFKG4vuZz/Attorney_Brief_Parcel111_ca690f1d.docx"
+           download>
+          ⬇ Download Brief (.docx)
+        </a>
+      </div>
+
+      <div class="doc-card">
+        <div class="doc-icon word">📝</div>
+        <div class="doc-meta">WORD DOCUMENT · FORMAL LETTER</div>
+        <h3>Permit &amp; Impact Fee Waiver Letter</h3>
+        <p>Formal letter to St. Johns County Growth Management requesting waivers for building
+           permits, water/sewer impact fees, environmental review, and driveway access permits
+           ($13,500–$20,500 total). Fill in [Date] before sending.</p>
+        <a class="btn-download"
+           href="https://d2xsxph8kpxj0f.cloudfront.net/310519663048247780/YN8Q6rhaLnbX2kFKG4vuZz/Parcel111_Fee_Waiver_Letter_b9fb1d43.docx"
+           download>
+          ⬇ Download Letter (.docx)
+        </a>
+      </div>
+
+      <div class="doc-card">
+        <div class="doc-icon excel">📊</div>
+        <div class="doc-meta">EXCEL SPREADSHEET · EXHIBIT A</div>
+        <h3>ISA Tree Valuation Spreadsheet</h3>
+        <p>Per-tree ISA/CTLA Trunk Formula calculations for all 29 trees. Includes DBH, trunk area,
+           species factor, condition factor, ISA value, replacement cost range, and counter-offer
+           summary. Use as Exhibit A with attorney brief.</p>
+        <a class="btn-download"
+           href="https://d2xsxph8kpxj0f.cloudfront.net/310519663048247780/YN8Q6rhaLnbX2kFKG4vuZz/Parcel111_ISA_Tree_Valuation_0a73be64.xlsx"
+           download>
+          ⬇ Download Spreadsheet (.xlsx)
+        </a>
+      </div>
+
+    </div>
+
+    <!-- Counter-offer summary table -->
+    <div class="section-title">Counter-Offer Summary</div>
+    <div class="summary-box">
+      <h2>Parcel 111 — Compensation Comparison</h2>
+      <table class="offer-table">
+        <thead>
+          <tr>
+            <th>Component</th>
+            <th>County Offer</th>
+            <th>Counter-Offer</th>
+            <th>Basis</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Land Acquisition (8,599 SF)</td>
+            <td>$27,950</td>
+            <td>$27,950</td>
+            <td>Accept — CBRE land value</td>
+          </tr>
+          <tr>
+            <td>Site Improvements</td>
+            <td>$101,812</td>
+            <td>$101,812</td>
+            <td>Accept — CBRE appraisal</td>
+          </tr>
+          <tr>
+            <td>Tree Replacement (ISA formula, 29 trees)</td>
+            <td>~$43,130 (in site impr.)</td>
+            <td>+$64,620</td>
+            <td>ISA formula delta over CBRE landscaping</td>
+          </tr>
+          <tr>
+            <td>Perimeter Fencing (6 ft vinyl, 511 LF)</td>
+            <td>Included in existing values</td>
+            <td>+$11,750</td>
+            <td>New replacement fence</td>
+          </tr>
+          <tr>
+            <td>Arborvitae Privacy Hedge (100 plants)</td>
+            <td>$0</td>
+            <td>+$5,500</td>
+            <td>Vegetative screening replacement</td>
+          </tr>
+          <tr>
+            <td>Permit &amp; Impact Fee Waivers</td>
+            <td>$0</td>
+            <td>+$17,000</td>
+            <td>Building + water/sewer + environmental</td>
+          </tr>
+          <tr>
+            <td>Severance Damages</td>
+            <td>$11,300</td>
+            <td>$11,300</td>
+            <td>Accept — CBRE appraisal</td>
+          </tr>
+          <tr class="highlight-row">
+            <td>TOTAL (conservative opening offer)</td>
+            <td>$200,850</td>
+            <td>$280,932</td>
+            <td>Defensible with ISA spreadsheet</td>
+          </tr>
+          <tr>
+            <td>TOTAL (maximum supportable)</td>
+            <td>$200,850</td>
+            <td>$335,000–$381,000</td>
+            <td>All items at high end of range</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Next steps -->
+    <div class="section-title">Recommended Next Steps</div>
+    <div class="summary-box">
+      <h2>Action Checklist for Attorney &amp; Owners</h2>
+      <table class="offer-table">
+        <thead>
+          <tr><th>#</th><th>Action</th><th>Priority</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>Retain ISA Certified Arborist (ASCA credentials) to sign the tree valuation spreadsheet — gives it evidentiary weight</td>
+            <td><strong>Immediate</strong></td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>Fill in [Date] on the Fee Waiver Letter and have attorney review before sending to County</td>
+            <td><strong>Before submission</strong></td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>Commission independent appraisal of remainder tract — $11,300 severance damage may be understated</td>
+            <td>Within 30 days</td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td>Request County's tree survey and arborist report under FL §73.071 disclosure requirements</td>
+            <td>Within 30 days</td>
+          </tr>
+          <tr>
+            <td>5</td>
+            <td>Submit counter-offer letter with ISA Spreadsheet (Exhibit A) and Attorney Brief (Exhibit B)</td>
+            <td>After arborist review</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  </div><!-- /main -->
+
+  <div class="footer">
+    Confidential — Prepared for Marty S. Young &amp; Dennis Comis · Parcel ID 084630-0000 · St. Johns County, FL<br>
+    This page and its documents are for negotiation purposes only and do not constitute legal advice.
+  </div>
+
+</body>
+</html>

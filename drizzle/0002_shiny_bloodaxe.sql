@@ -1,0 +1,20 @@
+CREATE TABLE `spartan_leads` (
+	`id` int AUTO_INCREMENT NOT NULL,
+	`firstName` varchar(128) NOT NULL,
+	`lastName` varchar(128) NOT NULL,
+	`email` varchar(320) NOT NULL,
+	`phone` varchar(64),
+	`company` varchar(256),
+	`projectType` enum('residential_remote','commercial_industrial','utility_scale','quick_power_station','scada_smart_meters','other') NOT NULL,
+	`capacityKw` varchar(64),
+	`country` varchar(128) NOT NULL,
+	`timeline` enum('immediate','1_3_months','3_6_months','6_12_months','over_12_months','planning') DEFAULT 'planning',
+	`projectDescription` text,
+	`status` enum('new','contacted','qualified','proposal_sent','closed_won','closed_lost') NOT NULL DEFAULT 'new',
+	`source` varchar(128) DEFAULT 'spartan-contact',
+	`ipAddress` varchar(64),
+	`notifiedAt` timestamp,
+	`createdAt` timestamp NOT NULL DEFAULT (now()),
+	`updatedAt` timestamp NOT NULL DEFAULT (now()) ON UPDATE CURRENT_TIMESTAMP,
+	CONSTRAINT `spartan_leads_id` PRIMARY KEY(`id`)
+);

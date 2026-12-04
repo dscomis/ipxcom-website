@@ -1,0 +1,420 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  
+  /* Custom tactical colors */
+  --color-cyan: #00d9ff;
+  --color-amber: #ffb627;
+  --color-green: #00ff87;
+  --color-slate: #0f1419;
+  --color-slate-light: #1a1f26;
+}
+
+/* Tactical Dark Theme - Geospatial Intelligence Aesthetic */
+:root {
+  --primary: var(--color-cyan);
+  --primary-foreground: var(--color-slate);
+  --sidebar-primary: var(--color-cyan);
+  --sidebar-primary-foreground: var(--color-slate);
+  --chart-1: var(--color-cyan);
+  --chart-2: var(--color-green);
+  --chart-3: var(--color-amber);
+  --chart-4: #6b8e7f;
+  --chart-5: #8b7355;
+  --radius: 0.5rem;
+  --background: var(--color-slate);
+  --foreground: oklch(0.92 0.005 240);
+  --card: var(--color-slate-light);
+  --card-foreground: oklch(0.92 0.005 240);
+  --popover: var(--color-slate-light);
+  --popover-foreground: oklch(0.92 0.005 240);
+  --secondary: oklch(0.18 0.01 240);
+  --secondary-foreground: oklch(0.85 0.005 240);
+  --muted: oklch(0.22 0.01 240);
+  --muted-foreground: oklch(0.65 0.01 240);
+  --accent: var(--color-cyan);
+  --accent-foreground: var(--color-slate);
+  --destructive: var(--color-amber);
+  --destructive-foreground: var(--color-slate);
+  --border: oklch(0.25 0.01 240 / 0.4);
+  --input: oklch(0.25 0.01 240 / 0.5);
+  --ring: var(--color-cyan);
+  --sidebar: var(--color-slate-light);
+  --sidebar-foreground: oklch(0.92 0.005 240);
+  --sidebar-accent: oklch(0.22 0.01 240);
+  --sidebar-accent-foreground: var(--color-cyan);
+  --sidebar-border: oklch(0.25 0.01 240 / 0.4);
+  --sidebar-ring: var(--color-cyan);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Roboto', sans-serif;
+  }
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  [type="button"]:not(:disabled),
+  [type="submit"]:not(:disabled),
+  [type="reset"]:not(:disabled),
+  a[href],
+  select:not(:disabled),
+  input[type="checkbox"]:not(:disabled),
+  input[type="radio"]:not(:disabled) {
+    @apply cursor-pointer;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+  
+  code, pre, .font-mono {
+    font-family: 'Fira Code', monospace;
+  }
+}
+
+@layer components {
+  .container {
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .flex {
+    min-height: 0;
+    min-width: 0;
+  }
+
+  @media (min-width: 640px) {
+    .container {
+      padding-left: 1.5rem;
+      padding-right: 1.5rem;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .container {
+      padding-left: 2rem;
+      padding-right: 2rem;
+      max-width: 1280px;
+    }
+  }
+  
+  /* Tactical glass card effect */
+  .glass-card {
+    background: rgba(26, 31, 38, 0.85);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(0, 217, 255, 0.2);
+  }
+  
+  /* Topographic pattern background */
+  .topo-bg {
+    background-image: url('https://private-us-east-1.manuscdn.com/sessionFile/o6Qqw2PYEaf6Lu9SJQguoJ/sandbox/yi7aQUA95t9SOKDbbDnJKm_1771262205195_na1fn_dGFjdGljYWwtcGF0dGVybg.png?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvbzZRcXcyUFlFYWY2THU5U0pRZ3VvSi9zYW5kYm94L3lpN2FRVUE5NXQ5U09LRGJiRG5KS21fMTc3MTI2MjIwNTE5NV9uYTFmbl9kR0ZqZEdsallXd3RjR0YwZEdWeWJnLnBuZz94LW9zcy1wcm9jZXNzPWltYWdlL3Jlc2l6ZSx3XzE5MjAsaF8xOTIwL2Zvcm1hdCx3ZWJwL3F1YWxpdHkscV84MCIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODc2MTYwMH19fV19&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=YOAWm7xozTP7en3p53c~GGdQZs4~Hf6ZLAcOlPc7zPjNVf~e4XbygWcRbjzTpilbt8tcTZP-sCepXH4Q7K2dvDKSXoxC4kTcdr1o2jsLYp8V5cmbSF87sAnvJ~4WSUNZFq5W6x1qY7qkG2~kRBtcIEvw62sn-zbAMQiE5S~NNL-AhBxXIfRw5lStpIigV6stqNXQRM-wv5J7DYesP-MH9D0YwI79K8EmYF4tqgqz89RvnEFxGV68Lf0ZCcxE2k2IQi8lX38sIiDvze6OgfSLF~MNvxM22tduK4Oo8Q8ymH2yl6MihuTYIuY5PACXiihPplLcj8~DkK6AciSBX20P0A__');
+    background-size: 512px 512px;
+    background-repeat: repeat;
+  }
+  
+  /* Glow effect for active elements */
+  .glow-cyan {
+    box-shadow: 0 0 20px rgba(0, 217, 255, 0.3);
+  }
+  
+  .glow-amber {
+    box-shadow: 0 0 20px rgba(255, 182, 39, 0.3);
+  }
+  
+  .glow-green {
+    box-shadow: 0 0 20px rgba(0, 255, 135, 0.3);
+  }
+}
+
+/* ── Anchor scroll offset for fixed nav bar ── */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px; /* accounts for fixed nav (top-bar ~32px + main-nav 64px) */
+}
+
+/* Extra scroll-margin on section anchors so the header bar is fully visible */
+section[id],
+div[id^="ipx-"] {
+  scroll-margin-top: 100px;
+}
+
+/* ── Mobile-first responsive utilities for NewHome sections ── */
+/* These classes override inline styles using !important on mobile */
+.ipx-grid-2 {
+  display: grid !important;
+  grid-template-columns: 1fr !important;
+  gap: 1.5rem !important;
+}
+@media (min-width: 768px) {
+  .ipx-grid-2 {
+    grid-template-columns: 1fr 1fr !important;
+    gap: 3rem !important;
+  }
+}
+@media (min-width: 1024px) {
+  .ipx-grid-2 {
+    gap: 4rem !important;
+  }
+}
+
+.ipx-grid-2-tight {
+  display: grid !important;
+  grid-template-columns: 1fr !important;
+  gap: 1.25rem !important;
+}
+@media (min-width: 768px) {
+  .ipx-grid-2-tight {
+    grid-template-columns: 1fr 1fr !important;
+    gap: 2rem !important;
+  }
+}
+
+.ipx-grid-3 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+@media (min-width: 640px) {
+  .ipx-grid-3 {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (min-width: 1024px) {
+  .ipx-grid-3 {
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 2rem;
+  }
+}
+
+.ipx-grid-4 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+}
+@media (min-width: 768px) {
+  .ipx-grid-4 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.ipx-section-pad {
+  padding: clamp(2.5rem, 6vw, 5rem) clamp(1rem, 5vw, 8rem);
+}
+
+.ipx-section-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+/* Fix horizontal overflow on mobile */
+body {
+  overflow-x: hidden;
+}
+
+/* Ensure images never overflow on mobile */
+img {
+  max-width: 100%;
+}
+
+/* Fix fixed-height images on mobile */
+@media (max-width: 767px) {
+  .ipx-img-tall {
+    height: 220px !important;
+  }
+  .ipx-img-medium {
+    height: 180px !important;
+  }
+  /* Reduce excessive section padding on mobile */
+  .ipx-section-pad {
+    padding: 2rem 1rem;
+  }
+}
+
+/* ── Comprehensive mobile responsive overrides ──────────────────────────────
+   These override inline styles that use fixed gridTemplateColumns: '1fr 1fr'
+   which don't respond to screen size changes.
+   All section content stacks vertically on mobile (< 768px).
+   ─────────────────────────────────────────────────────────────────────────── */
+
+@media (max-width: 767px) {
+
+  /* Force all inline-style grids to single column on mobile */
+  [style*="gridTemplateColumns: '1fr 1fr'"],
+  [style*='gridTemplateColumns: "1fr 1fr"'],
+  [style*="grid-template-columns: 1fr 1fr"],
+  [style*="gridTemplateColumns:'1fr 1fr'"] {
+    grid-template-columns: 1fr !important;
+    gap: 1.5rem !important;
+  }
+
+  /* Fix 3-col grids */
+  [style*="gridTemplateColumns: 'repeat(3, 1fr)'"],
+  [style*="gridTemplateColumns: '1fr 1fr 1fr'"],
+  [style*="grid-template-columns: repeat(3, 1fr)"] {
+    grid-template-columns: 1fr !important;
+    gap: 1rem !important;
+  }
+
+  /* Fix 4-col grids — go to 2 cols on mobile */
+  [style*="gridTemplateColumns: 'repeat(4,1fr)'"],
+  [style*="gridTemplateColumns: 'repeat(4, 1fr)'"],
+  [style*="grid-template-columns: repeat(4, 1fr)"] {
+    grid-template-columns: 1fr 1fr !important;
+    gap: 0 !important;
+  }
+
+  /* Fix section padding on mobile */
+  [style*="padding: 'clamp(3rem"],
+  [style*="padding: clamp(3rem"] {
+    padding: 2rem 1rem !important;
+  }
+
+  /* Reduce excessive horizontal padding */
+  [style*="clamp(2rem, 8vw, 8rem)"],
+  [style*="clamp(2rem, 6vw, 6rem)"] {
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+  }
+
+  /* Fix fixed-height images that overflow on mobile */
+  [style*="height: '420px'"],
+  [style*="height: '400px'"],
+  [style*="height: '380px'"],
+  [style*="height: '360px'"],
+  [style*="height: '340px'"],
+  [style*="height: '320px'"],
+  [style*="height: '300px'"],
+  [style*="height: 420px"],
+  [style*="height: 400px"],
+  [style*="height: 380px"],
+  [style*="height: 360px"],
+  [style*="height: 340px"],
+  [style*="height: 320px"],
+  [style*="height: 300px"] {
+    height: 220px !important;
+  }
+
+  [style*="height: '600px'"],
+  [style*="height: '680px'"],
+  [style*="height: 600px"],
+  [style*="height: 680px"] {
+    height: 280px !important;
+  }
+
+  /* Fix maxHeight on hero images */
+  [style*="maxHeight: '600px'"] {
+    max-height: 280px !important;
+  }
+
+  /* Fix minHeight on sections */
+  [style*="minHeight: '680px'"],
+  [style*="minHeight: '520px'"] {
+    min-height: unset !important;
+  }
+
+  /* Reduce gap on flex rows that should stack */
+  [style*="gap: '4rem'"] {
+    gap: 1.5rem !important;
+  }
+  [style*="gap: '3rem'"] {
+    gap: 1.25rem !important;
+  }
+  [style*="gap: '2.5rem'"] {
+    gap: 1rem !important;
+  }
+
+  /* Fix whiteSpace: nowrap on headings that overflow */
+  [style*="whiteSpace: 'nowrap'"],
+  [style*="white-space: nowrap"] {
+    white-space: normal !important;
+  }
+
+  /* Fix the hero section stats bar */
+  .grid.grid-cols-2.md\:grid-cols-4 {
+    grid-template-columns: 1fr 1fr !important;
+  }
+
+  /* Fix the hero section padding */
+  .max-w-7xl.mx-auto.px-8 {
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+  }
+
+  /* Fix the industries grid */
+  .grid.grid-cols-2.md\:grid-cols-4.gap-px {
+    grid-template-columns: 1fr 1fr !important;
+  }
+
+  /* Navigation: ensure mobile menu items are readable */
+  nav {
+    padding-left: 0.75rem !important;
+    padding-right: 0.75rem !important;
+  }
+
+  /* Fix the hero h1 font size on small screens */
+  .text-5xl {
+    font-size: 2rem !important;
+  }
+  .text-7xl {
+    font-size: 2.5rem !important;
+  }
+}
+
+/* Tablet adjustments (768px - 1023px) */
+@media (min-width: 768px) and (max-width: 1023px) {
+  [style*="gap: '4rem'"] {
+    gap: 2rem !important;
+  }
+  [style*="clamp(2rem, 8vw, 8rem)"] {
+    padding-left: 2rem !important;
+    padding-right: 2rem !important;
+  }
+}

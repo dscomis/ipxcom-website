@@ -1,0 +1,36 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "title": "Recovery"
+    },
+    {
+      "path": "/vsat/",
+      "title": "VSAT Network"
+    },
+    {
+      "path": "/network/",
+      "title": "Communications & Infrastructure"
+    },
+    {
+      "path": "/solutions/",
+      "title": "Eleven Recovery Solutions"
+    },
+    {
+      "path": "/telecom/",
+      "title": "Telecom Tower Construction"
+    },
+    {
+      "path": "/library/",
+      "title": "Engineering Library"
+    },
+    {
+      "path": "/performance/",
+      "title": "Past Performance"
+    },
+    {
+      "path": "/contact/",
+      "title": "Contact IPXCOM"
+    }
+  ]
+}
