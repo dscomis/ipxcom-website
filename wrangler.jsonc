@@ -1,0 +1,11 @@
+// Cloudflare deployment settings for www.ipxcom.com.
+// The site is static: Cloudflare serves the built files in dist/public.
+{
+  "name": "ipxcom-website",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist/public",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none"
+  }
+}
