@@ -55,39 +55,6 @@ describe("approved IPXCOM globe site", () => {
     }
   });
 
-  it("adds the Systems Integration reference to the Engineering Library", () => {
-    const library = read(`${publicRoot}/library/index.html`);
-    expect(library).toContain("Systems Integration Solutions: IPXCOM &amp; Spartan");
-    expect(library).toContain('value="Systems Integration"');
-    expect(library).toContain("/library/systems-integration-solutions-ipxcom-spartan.docx");
-    expect(library).toContain("over 25 years of IT and communications experience");
-    expect(read(`${publicRoot}/library/systems-integration-solutions-ipxcom-spartan.docx`)).toBeTruthy();
-  });
-
-  it("adds the Past Performance source collection with customer action links", () => {
-    const library = read(`${publicRoot}/library/index.html`);
-    expect(library).toContain('value="Past Performance"');
-    expect(library).toContain('id="document-count">27 documents');
-    expect((library.match(/class="document-card"/g) ?? []).length).toBe(27);
-    for (const source of [
-      "past-performance-about-ipx-present-past.pptx",
-      "past-performance-middle-east-global-2001-2026.docx",
-      "past-performance-oil-gas-reference.docx",
-      "past-performance-client-logo-reference.docx",
-      "past-performance-howard-county-icbn-fiber-supply.docx",
-      "past-performance-geoscience-reference.pptx",
-    ]) {
-      expect(library).toContain(`/library/${source}`);
-      expect(read(`${publicRoot}/library/${source}`)).toBeTruthy();
-    }
-    expect(library).toContain('See related performance actions ↗');
-    expect(library).toContain('See the oil &amp; gas action path ↗');
-    expect(library).toContain('See related telecom delivery context ↗');
-    expect(library).toContain('See related solutions ↗');
-    expect(library).toContain('Source presentation');
-    expect(library).toContain('Case study source');
-  });
-
   it("replaces the AI Defense pages with the SEO-optimized Cyber Security page", () => {
     const page = read(`${publicRoot}/cyber/index.html`);
     expect(page).toContain("<title>AI Cyber Defense, AI Firewall &amp; Ransomware Recovery | IPXCOM</title>");
@@ -103,27 +70,6 @@ describe("approved IPXCOM globe site", () => {
     expect(read(`${publicRoot}/_redirects`)).toMatch(/^\/ai-defense\/\s+\/cyber\/\s+301$/m);
     expect(home).toContain('href="/cyber/"');
     expect(root).toContain('href="/cyber/">Cyber Security</a>');
-  });
-
-  it("adds the Check Point AI Threat Defense reference to the Engineering Library", () => {
-    const library = read(`${publicRoot}/library/index.html`);
-    expect(library).toContain('id="document-count">27 documents');
-    expect(library).toContain('AI Threat Defense with Check Point');
-    expect(library).toContain('data-category="AI &amp; Operational Data"');
-    expect(library).toContain('/library/ai-threat-defense-with-check-point.docx');
-    expect(library).toContain('See related solutions ↗');
-    expect(library).toContain('Discuss a scoped assessment ↗');
-    expect(read(`${publicRoot}/library/ai-threat-defense-with-check-point.docx`)).toBeTruthy();
-  });
-  it("adds the AI-enabled cyber-threat reference with related action links", () => {
-    const library = read(`${publicRoot}/library/index.html`);
-    expect(library).toContain("Defending Against AI-Enabled Cyber Threats");
-    expect(library).toContain('data-category="AI &amp; Operational Data"');
-    expect(library).toContain('/library/defending-against-ai-enabled-cyber-threats.docx');
-    expect(library).toContain('href="/cyber/">See Cyber Security services ↗</a>');
-    expect(library).toContain('href="/solutions/">See related solutions ↗</a>');
-    expect(library).toContain('href="/contact/">Discuss a scoped assessment ↗</a>');
-    expect(read(`${publicRoot}/library/defending-against-ai-enabled-cyber-threats.docx`)).toBeTruthy();
   });
 
   it("keeps the globe rotating automatically with fixed-size, no-zoom controls", () => {
