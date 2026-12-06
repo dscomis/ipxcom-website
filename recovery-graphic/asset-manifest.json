@@ -1,0 +1,146 @@
+[
+  {
+    "source": "https://www.ipxcom.com/styles.css",
+    "local": "assets/styles.css"
+  },
+  {
+    "source": "https://www.ipxcom.com/update.css",
+    "local": "assets/update.css"
+  },
+  {
+    "source": "https://www.ipxcom.com/live-network.css",
+    "local": "assets/live-network.css"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/firacode/v27/uU9NCBsR6Z2vfE9aq3bh0NSDulI.woff2",
+    "local": "assets/fonts/cd1c826ac1581df042.woff2"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/firacode/v27/uU9NCBsR6Z2vfE9aq3bh2dSDulI.woff2",
+    "local": "assets/fonts/f3616365de9c8d7f2c.woff2"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/firacode/v27/uU9NCBsR6Z2vfE9aq3bh0dSDulI.woff2",
+    "local": "assets/fonts/81be7fd4483b9f5bb2.woff2"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/firacode/v27/uU9NCBsR6Z2vfE9aq3bh3tSDulI.woff2",
+    "local": "assets/fonts/285c07bc7ffa480712.woff2"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/firacode/v27/uU9NCBsR6Z2vfE9aq3bhZ_Wmh2uX.woff2",
+    "local": "assets/fonts/87b3a3bfcc630dacf7.woff2"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/firacode/v27/uU9NCBsR6Z2vfE9aq3bh09SDulI.woff2",
+    "local": "assets/fonts/890c9b78f55bb7f4e3.woff2"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/firacode/v27/uU9NCBsR6Z2vfE9aq3bh3dSD.woff2",
+    "local": "assets/fonts/0edcdcca030a2c0360.woff2"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/orbitron/v35/yMJRMIlzdpvBhQQL_Qq7dy0.woff2",
+    "local": "assets/fonts/4a440f59a6bae9d20a.woff2"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3GUBGEe.woff2",
+    "local": "assets/fonts/78e4260aaa9498dc0f.woff2"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3iUBGEe.woff2",
+    "local": "assets/fonts/000fec62282349e8b4.woff2"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3CUBGEe.woff2",
+    "local": "assets/fonts/b1014ee1bc15a51526.woff2"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3-UBGEe.woff2",
+    "local": "assets/fonts/cfdf6f20d497ac43db.woff2"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMawCUBGEe.woff2",
+    "local": "assets/fonts/cf69d4bd86681ac6b0.woff2"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMaxKUBGEe.woff2",
+    "local": "assets/fonts/f24f53f8e279cd03f1.woff2"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3OUBGEe.woff2",
+    "local": "assets/fonts/ce075ab86dc1c62307.woff2"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3KUBGEe.woff2",
+    "local": "assets/fonts/4e54fc361061b452af.woff2"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2",
+    "local": "assets/fonts/890de452eac592c62a.woff2"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B4-Lwz3nWuZEC.woff2",
+    "local": "assets/fonts/d0331e23a41aca95e2.woff2"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B4-Lwz3jWuZEC.woff2",
+    "local": "assets/fonts/2dade00f521a0cb68d.woff2"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B4-Lwz3bWuQ.woff2",
+    "local": "assets/fonts/fdb19320c0ecde519f.woff2"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B4873z3nWuZEC.woff2",
+    "local": "assets/fonts/8fbedc8e644362eca3.woff2"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B4873z3jWuZEC.woff2",
+    "local": "assets/fonts/9c9153ac33826481b4.woff2"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B4873z3bWuQ.woff2",
+    "local": "assets/fonts/808d8d26b49135abc0.woff2"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B46r2z3nWuZEC.woff2",
+    "local": "assets/fonts/4f27cb617be4e0a730.woff2"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B46r2z3jWuZEC.woff2",
+    "local": "assets/fonts/52b6c390ce642b7df8.woff2"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B46r2z3bWuQ.woff2",
+    "local": "assets/fonts/2a84ba04cd81470810.woff2"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx3cwhsk.woff2",
+    "local": "assets/fonts/6b5e37b52d26eeac6a.woff2"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxTcwhsk.woff2",
+    "local": "assets/fonts/eb83d8d40af4411f39.woff2"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxPcwhsk.woff2",
+    "local": "assets/fonts/99e400330f36ae77c8.woff2"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx_cwhsk.woff2",
+    "local": "assets/fonts/c4064400db3750ce82.woff2"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx7cwhsk.woff2",
+    "local": "assets/fonts/b19c2080652a3c2b12.woff2"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxDcwg.woff2",
+    "local": "assets/fonts/cc27b30471250057c5.woff2"
+  },
+  {
+    "source": "https://www.ipxcom.com/media/northrop-grumman-system-integrator-award-enhanced-v2_a75ece94.png",
+    "local": "assets/media/northrop-grumman-system-integrator-award-enhanced-v2_a75ece94.png"
+  }
+]
