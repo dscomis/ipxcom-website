@@ -93,7 +93,7 @@ html,body{margin:0;background:#10171d}
 @media (max-width:600px){#ipxcom-live-network .wrap{padding:0 16px}
 #ipxcom-live-network .techs{grid-template-columns:repeat(2,1fr)}
 #ipxcom-live-network .hud-grid b{font-size:24px}}
-@media (prefers-reduced-motion:reduce){#ipxcom-live-network .flow,#ipxcom-live-network .ring,#ipxcom-live-network .bob,#ipxcom-live-network .hover,#ipxcom-live-network .rock,#ipxcom-live-network .star,#ipxcom-live-network .led{animation:none}
+@media (prefers-reduced-motion:reduce){
 #ipxcom-live-network .ring{opacity:.25;transform:scale(.6)}}
 
 /* IPXCOM reference-site finish: charcoal, cyan, squared geometry. */
@@ -177,8 +177,16 @@ html,body{margin:0;background:#10171d}
   #ipxcom-live-network .network-actions {gap:12px}
   #ipxcom-live-network .scope-note {font-size:11px}
 }
+/* The diagram keeps moving for visitors whose system asks for reduced motion
+   (owner's choice, Dec 6), but at roughly a third of the normal speed. */
 @media(prefers-reduced-motion:reduce) {
-  #ipxcom-live-network *, #ipxcom-live-network *::before, #ipxcom-live-network *::after {animation:none!important;transition:none!important}
+  #ipxcom-live-network .flow{animation:ipxnet-dash 3.3s linear infinite!important}
+  #ipxcom-live-network .ring{animation:ipxnet-ring 9s linear infinite!important}
+  #ipxcom-live-network .bob{animation:ipxnet-bob 14s ease-in-out infinite!important}
+  #ipxcom-live-network .hover{animation:ipxnet-hov 6s ease-in-out infinite!important}
+  #ipxcom-live-network .led{animation:ipxnet-blink 3s steps(2,start) infinite!important}
+  #ipxcom-live-network .rock{animation:ipxnet-rock 7s ease-in-out infinite alternate!important}
+  #ipxcom-live-network .star{animation:ipxnet-tw 8s ease-in-out infinite!important}
 }
 
 /* Security and drone applications share the existing transport network. */

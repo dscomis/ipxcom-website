@@ -29,8 +29,8 @@ root.dataset.initialized = 'true';
 const $ = id => root.querySelector('#ipxnet-' + id);
 const svg = $('scene');
 const motionQuery = matchMedia('(prefers-reduced-motion: reduce)');
-let reduce = motionQuery.matches;
-motionQuery.addEventListener('change', e => { reduce = e.matches; if (reduce) { for (const p of packets) p.g.remove(); packets.length = 0; } });
+// Data packets keep moving even when the system asks for reduced motion (owner's choice, Dec 6).
+let reduce = false;
 let visible = true;
 const visibilityObserver = new IntersectionObserver(entries => { visible = entries[0].isIntersecting; });
 visibilityObserver.observe(root);
