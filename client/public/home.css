@@ -39,3 +39,10 @@
 @media(max-width:900px){.hm-paths,.hm-cols{grid-template-columns:1fr}.hm-path+.hm-path{border-left:0;border-top:1px solid var(--line)}.hm-proof{grid-template-columns:repeat(2,minmax(0,1fr))}.hm-proof div{border-left:0;border-top:1px solid var(--line)}}
 @media(max-width:520px){.hm-proof{grid-template-columns:1fr}}
 .hm-hero h1 span{color:var(--white)}
+.hm-skip{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-top:1px solid var(--line);font-family:var(--mono);font-size:11px;letter-spacing:1.6px;text-transform:uppercase}
+.hm-skip a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 26px;min-height:50px;text-decoration:none}
+.hm-skip a+a{border-left:1px solid var(--line)}
+.hm-skip a>span{color:var(--muted)}
+.hm-skip b{font-weight:500;color:var(--cyan)}
+.hm-skip a:hover,.hm-skip a:focus-visible{background:#0e2027}.hm-skip a:hover b{color:var(--white)}
+@media(max-width:900px){.hm-skip{grid-template-columns:1fr}.hm-skip a+a{border-left:0;border-top:1px solid var(--line)}}
