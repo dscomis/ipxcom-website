@@ -7,7 +7,9 @@ const clientRoot = `${here}/../client`;
 const publicRoot = `${clientRoot}/public`;
 const read = (path: string) => readFileSync(path, "utf8");
 
-const root = read(`${clientRoot}/index.html`);
+// The original homepage content now lives on /infrastructure/; the homepage is the two-path fork.
+const root = read(`${publicRoot}/infrastructure/index.html`);
+const home = read(`${clientRoot}/index.html`);
 const globe = read(`${publicRoot}/globe.js`);
 const globeCss = read(`${publicRoot}/globe.css`);
 const updateCss = read(`${publicRoot}/update.css`);
@@ -16,11 +18,11 @@ const liveNetworkCss = read(`${publicRoot}/live-network.css`);
 const i18n = read(`${publicRoot}/i18n.js`);
 const robots = read(`${publicRoot}/robots.txt`);
 const sitemap = read(`${publicRoot}/sitemap.xml`);
-const routes = ["vsat", "network", "solutions", "telecom", "ai-defense", "library", "performance", "contact"];
+const routes = ["vsat", "network", "solutions", "telecom", "cyber", "infrastructure", "library", "performance", "contact"];
 
 describe("approved IPXCOM globe site", () => {
   it("uses the approved opening banner, versioned assets, and exact contact details", () => {
-    expect(root).toContain("<title>Oilfield Telecom, SCADA &amp; Remote Site Connectivity | IPXCOM</title>");
+    expect(root).toContain("<title>Oilfield Telecom, VSAT &amp; SCADA Infrastructure Recovery | IPXCOM</title>");
     expect(root).toContain("248 UN CTBTO Sites installed by IPXCOM with continued maintenance and support for 2026-2027");
     expect(root).toContain("Completing 10th Year");
     expect(root).toContain("tel:+17132999928");
@@ -86,18 +88,21 @@ describe("approved IPXCOM globe site", () => {
     expect(library).toContain('Case study source');
   });
 
-  it("adds the SEO-optimized AI Defense landing page and its service paths", () => {
-    const page = read(`${publicRoot}/ai-defense/index.html`);
-    expect(page).toContain("<title>AI Threat Defense, Firewalls &amp; Commvault Recovery | IPXCOM</title>");
+  it("replaces the AI Defense pages with the SEO-optimized Cyber Security page", () => {
+    const page = read(`${publicRoot}/cyber/index.html`);
+    expect(page).toContain("<title>AI Cyber Defense, AI Firewall &amp; Ransomware Recovery | IPXCOM</title>");
     expect(page).toContain('name="description"');
-    expect(page).toContain("Deploy new firewall protection");
-    expect(page).toContain("Build a clean Commvault recovery path");
-    expect(page).toContain("Turn strategy into an operating plan");
-    expect(page).toContain("/library/ai-threat-defense-with-check-point.docx");
+    expect(page).toContain('href="https://www.ipxcom.com/cyber/" rel="canonical"');
+    expect(page).toContain('"@type": "Service"');
+    expect(page).toContain("Block threats. Detect intrusions.");
+    expect(page).toContain("Restored clean.");
+    expect(page).not.toContain("MULTI-PRONGED");
     expect(page).toContain('href="/contact/"');
-    expect(page).toContain("Final equipment, licensing, compatibility, and vendor/distributor availability must be confirmed");
-    expect(sitemap).toContain("https://www.ipxcom.com/ai-defense/");
-    expect(root).toContain('href="/ai-defense/"');
+    expect(sitemap).toContain("https://www.ipxcom.com/cyber/");
+    expect(sitemap).not.toContain("https://www.ipxcom.com/ai-defense/");
+    expect(read(`${publicRoot}/_redirects`)).toMatch(/^\/ai-defense\/\s+\/cyber\/\s+301$/m);
+    expect(home).toContain('href="/cyber/"');
+    expect(root).toContain('href="/cyber/">Cyber Security</a>');
   });
 
   it("adds the Check Point AI Threat Defense reference to the Engineering Library", () => {
@@ -115,7 +120,7 @@ describe("approved IPXCOM globe site", () => {
     expect(library).toContain("Defending Against AI-Enabled Cyber Threats");
     expect(library).toContain('data-category="AI &amp; Operational Data"');
     expect(library).toContain('/library/defending-against-ai-enabled-cyber-threats.docx');
-    expect(library).toContain('href="/ai-defense/">See AI Defense services ↗</a>');
+    expect(library).toContain('href="/cyber/">See Cyber Security services ↗</a>');
     expect(library).toContain('href="/solutions/">See related solutions ↗</a>');
     expect(library).toContain('href="/contact/">Discuss a scoped assessment ↗</a>');
     expect(read(`${publicRoot}/library/defending-against-ai-enabled-cyber-threats.docx`)).toBeTruthy();
@@ -300,7 +305,8 @@ describe("approved IPXCOM globe site", () => {
   it("connects the VSAT parent stop to its detail branch and the recovery overview", () => {
     const vsat = root.indexOf('id="vsat-details"');
     const overview = root.indexOf('id="ipxcom-live-network"');
-    const nextSection = root.indexOf('id="problems"');
+    // Section order follows the owner's INFRA deck (Dec 6): problems now sits near the top.
+    const nextSection = root.indexOf('id="solutions"');
     expect(vsat).toBeGreaterThanOrEqual(0);
     expect(overview).toBeGreaterThan(vsat);
     expect(nextSection).toBeGreaterThan(overview);
@@ -410,6 +416,9 @@ describe("approved IPXCOM globe site", () => {
     expect(root).toContain('update.css?v=global-manpower-flow-20261120');
   });
   it("publishes a crawlable, canonical SEO baseline", () => {
+    expect(home).toContain('<link href="https://www.ipxcom.com/" rel="canonical"/>');
+    expect(home).toContain("<title>IPXCOM | Critical Infrastructure Recovery &amp; AI Cyber Defense</title>");
+    expect(home).toContain('"@type": "VideoObject"');
     expect(root).toContain('rel="canonical"');
     expect(root).toContain('https://www.ipxcom.com/');
     expect(root).toContain('name="robots"');
