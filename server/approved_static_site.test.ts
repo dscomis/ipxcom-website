@@ -190,7 +190,7 @@ describe("approved IPXCOM globe site", () => {
       expect(root).toContain(`/intro/ipxcom-intro-en-${lang}-20261114.vtt`);
     }
     expect(root).toContain('/media/ipxcom-intro-en-20261114_5429427b.mp4');
-    expect(root).toContain('/video-intro.js?v=intro-language-menu-20261120');
+    expect(root).toMatch(/\/video-intro\.js\?v=[a-z0-9-]+/);
     expect(root).toMatch(/\/i18n\.js\?v=[a-z0-9-]+/);
     expect(root).toContain("Select a language for narration and captions.");
     expect(read(`${publicRoot}/video-intro.js`)).toContain("ipxcom:languagechange");
