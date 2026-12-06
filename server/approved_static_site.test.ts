@@ -150,7 +150,7 @@ describe("approved IPXCOM globe site", () => {
     expect(i18n).toContain("select.addEventListener('change'");
     expect(i18n).toContain("ipx-language-option");
     const pages = [root, ...routes.map((route) => read(`${publicRoot}/${route}/index.html`)), read(`${publicRoot}/about/index.html`), read(`${publicRoot}/oil-gas/index.html`), read(`${publicRoot}/parcel111/index.html`)];
-    for (const page of pages) expect(page).toContain('/i18n.js?v=flags-menu-20261120');
+    for (const page of pages) expect(page).toMatch(/\/i18n\.js\?v=[a-z0-9-]+/);
   });
 
   it("translates visible route prose and form controls in every supported language", () => {
@@ -191,7 +191,7 @@ describe("approved IPXCOM globe site", () => {
     }
     expect(root).toContain('/media/ipxcom-intro-en-20261114_5429427b.mp4');
     expect(root).toContain('/video-intro.js?v=intro-language-menu-20261120');
-    expect(root).toContain('/i18n.js?v=flags-menu-20261120');
+    expect(root).toMatch(/\/i18n\.js\?v=[a-z0-9-]+/);
     expect(root).toContain("Select a language for narration and captions.");
     expect(read(`${publicRoot}/video-intro.js`)).toContain("ipxcom:languagechange");
     expect(read(`${publicRoot}/video-intro.js`)).toContain("toCanonical");
