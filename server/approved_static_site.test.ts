@@ -191,7 +191,7 @@ describe("approved IPXCOM globe site", () => {
   });
 
   it("assembles eight material stops and keeps supporting branches on detail routes", () => {
-    const stopIds = ["hero", "vsat", "ipxcom-live-network", "problems", "performance", "last-slide"];
+    const stopIds = ["hero", "vsat", "ipxcom-live-network", "problems", "last-slide"];
     expect(root).not.toContain('class="workflow-stop-nav"');
     expect(root).not.toContain('id="quick-site-installs"');
     expect(root).not.toContain('class="ai-intelligence-section"');
@@ -217,7 +217,6 @@ describe("approved IPXCOM globe site", () => {
     expect(root).toContain("rebuilding damaged infrastructure in the Middle East and Ukraine");
     expect(root).toContain("IPXCOM reports a network of more than 100 engineers");
     expect(root).not.toContain('<span class="solution-number">');
-    expect(root).toContain("<div><span>01</span><h3>Assess</h3>");
     expect(read(`${publicRoot}/solutions/index.html`)).toContain("Hybrid Technology Solutions.");
     expect(read(`${publicRoot}/solutions/index.html`)).not.toContain('<span class="solution-number">');
   });
@@ -292,19 +291,18 @@ describe("approved IPXCOM globe site", () => {
       expect(liveNetwork).toContain(`t:'${name}'`);
     }
     expect(root).toContain("01 / REHABILITATE");
-    expect(root).toContain("01</span><h3>Assess</h3>");
     expect(root).toContain("ENERGY RECOVERY &amp; RESILIENCE");
     expect(root).toContain('href="/solutions/#hybrid-technology-solutions"');
   });
 
   it("adds the Global Manpower repair-and-restore continuation without creating a new main stop", () => {
-    expect(root).toContain('id="manpower-continuation"');
-    expect(root).toContain("Global Manpower is trained to repair and restore sites");
-    expect(root).toContain("ONE COORDINATED RECOVERY PROGRAM");
-    for (const step of ["Assess", "Stabilize", "Repair", "Reconnect", "Monitor", "Operate"]) {
-      expect(root).toContain(`<span>${step}</span>`);
-    }
-    expect(root).toContain('id="recovery-workflow"');
+    // Trim level 2 (Dec 6): the six-step workflow appeared three times; the
+    // interactive Global Manpower architecture now carries it alone.
+    expect(root).not.toContain('id="manpower-continuation"');
+    expect(root).not.toContain('id="recovery-workflow"');
+    expect(root).not.toContain('id="performance"');
+    expect(root).toContain('href="/performance/"');
+    expect(root).toContain("Global Manpower");
     expect(updateCss).toContain(".manpower-process");
   });
 
