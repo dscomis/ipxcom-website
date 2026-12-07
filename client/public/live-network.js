@@ -541,6 +541,11 @@ for(const [i,k] of SOLUTION_KEYS.entries()){
   b.addEventListener('click',()=>{locked=locked===k?null:k;setFocus(locked);syncPressed();showSolution(locked||'manpower');});
   techs.appendChild(b);
 }
+// Phones: a compact list of links instead of ten tall cards (Dec 6).
+const SOLUTION_PAGES={manpower:'local-workforce-lifecycle-support',scada:'scada-iot-monitoring-recovery',comms:'protected-fiber-field-communications',security:'security-thermal-site-awareness',drone:'damage-assessment-asset-mapping',ai:'ai-intelligence-maintenance-workflows',iot:'scada-iot-monitoring-recovery',pipeline:'pipeline-detection-integrity-repair',buildings:'operations-facilities-equipment-shelters',power:'distributed-power-gas-integration'};
+{const nav=document.createElement('nav');nav.className='mobile-solution-list';nav.setAttribute('aria-label','Recovery solutions');
+nav.innerHTML='<p>RECOVERY SOLUTIONS</p><ul>'+SOLUTION_KEYS.map(k=>`<li><a href="/solutions/#${SOLUTION_PAGES[k]}" style="--c:${SOLUTIONS[k].c}"><i></i><span>${SOLUTIONS[k].name}</span><b aria-hidden="true">→</b></a></li>`).join('')+'</ul>';
+techs.classList.add('has-mobile-list');techs.insertAdjacentElement('afterend',nav);}
 root.querySelector('.workforce-link').addEventListener('click',()=>{locked='manpower';setFocus(locked);syncPressed();showSolution('manpower');$('solution-manpower').focus({preventScroll:true});});
 root.querySelector('.reset-view').addEventListener('click',()=>{locked=null;setFocus(null);syncPressed();showSolution('manpower');});
 root.addEventListener('keydown',e=>{if(e.key==='Escape')showSolution('manpower');});
