@@ -326,15 +326,16 @@ html,body{margin:0;background:#10171d}
 #ipxcom-live-network .leo-note{font-family:'JetBrains Mono';font-size:8px;letter-spacing:.09em;fill:#7895a3}
 .power-detail-link{display:inline-flex;align-items:center;gap:.45rem;margin-top:1rem;color:#f5a524;border-bottom:1px solid rgba(245,165,36,.55);font:600 .72rem/1.2 'JetBrains Mono',monospace;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;padding-bottom:.35rem}.power-detail-link:hover,.power-detail-link:focus-visible{color:#fff;border-color:#fff}
 
-.mobile-solution-list{display:none}
-@media(max-width:760px){
+/* Solutions index (Dec 7): one clean list of links on every screen size; replaces the card grid. */
 #ipxcom-live-network .has-mobile-list{display:none!important}
-#ipxcom-live-network .mobile-solution-list{display:block!important;margin:8px 0 28px;border-top:1px solid rgba(255,255,255,.14)}
-#ipxcom-live-network .mobile-solution-list p{font:500 11px "Fira Code",monospace!important;letter-spacing:2px;color:#36c5f0;margin:18px 0 6px;text-transform:uppercase}
-#ipxcom-live-network .mobile-solution-list ul{list-style:none!important;margin:0!important;padding:0!important}
+#ipxcom-live-network .mobile-solution-list{display:block!important;margin:12px 0 32px;border-top:1px solid rgba(255,255,255,.14)}
+#ipxcom-live-network .mobile-solution-list p{font:500 11px "Fira Code",monospace!important;letter-spacing:2px;color:#36c5f0;margin:20px 0 8px;text-transform:uppercase}
+#ipxcom-live-network .mobile-solution-list ul{list-style:none!important;margin:0!important;padding:0!important;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px}
 #ipxcom-live-network .mobile-solution-list li{margin:0!important;padding:0!important}
-#ipxcom-live-network .mobile-solution-list a{margin:0!important;display:flex;align-items:center;gap:14px;min-height:54px;padding:6px 2px!important;border-bottom:1px solid rgba(255,255,255,.12);color:#fff!important;font:500 17px/1.3 Roboto,Arial,sans-serif!important;letter-spacing:0!important;text-transform:none!important;text-decoration:none}
+#ipxcom-live-network .mobile-solution-list a{margin:0!important;display:flex;align-items:center;gap:14px;min-height:56px;padding:6px 4px!important;border-bottom:1px solid rgba(255,255,255,.12);color:#fff!important;font:500 17px/1.3 Roboto,Arial,sans-serif!important;letter-spacing:0!important;text-transform:none!important;text-decoration:none;transition:background .2s}
+#ipxcom-live-network .mobile-solution-list a:hover,#ipxcom-live-network .mobile-solution-list a:focus-visible{background:rgba(255,255,255,.04)}
+#ipxcom-live-network .mobile-solution-list a:hover span{color:var(--c)}
 #ipxcom-live-network .mobile-solution-list a i{width:10px;height:10px;flex:none;background:var(--c)}
 #ipxcom-live-network .mobile-solution-list a span{flex:1}
 #ipxcom-live-network .mobile-solution-list a b{color:var(--c);font-weight:400;font-size:20px}
-}
+@media(max-width:760px){#ipxcom-live-network .mobile-solution-list ul{grid-template-columns:1fr}}
