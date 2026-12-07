@@ -94,3 +94,31 @@
 @media(max-width:600px){.cy-section{padding:56px 0}.cy-stats,.cy-kpis,.cy-grid-2,.cy-grid-3,.cy-flow{grid-template-columns:1fr}.cy-stats div,.cy-kpis div{border-left:0;border-top:1px solid var(--line)}.cy-stats div:first-child,.cy-kpis div:first-child{border-top:0}.cy-checks{grid-template-columns:repeat(2,minmax(0,1fr))}}
 #ai-cyber h3.aic-h{font-size:clamp(22px,2.6vw,32px);color:var(--c);margin-bottom:18px}
 .cy-hero h1 span{color:var(--white)}
+
+/* Indexes (Dec 7): each section is one screen; detail lives on /cyber/solutions/ */
+.cy-index{margin:18px 0 8px;border-top:1px solid var(--line)}
+.cy-index p{font:500 11px var(--mono);letter-spacing:2px;color:var(--cyan);margin:18px 0 6px}
+.cy-index ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px}
+.cy-index ul.one{grid-template-columns:1fr}
+.cy-index li{margin:0;padding:0}
+.cy-index a{display:flex;align-items:center;gap:14px;min-height:56px;padding:6px 4px;border-bottom:1px solid var(--line);color:var(--white);font:500 17px/1.3 Roboto,Arial,sans-serif;text-decoration:none;transition:background .2s}
+.cy-index a:hover,.cy-index a:focus-visible{background:rgba(255,255,255,.04)}
+.cy-index a:hover span{color:var(--c)}
+.cy-index a i{width:10px;height:10px;flex:none;background:var(--c)}
+.cy-index a span{flex:1}
+.cy-index a b{color:var(--c);font-weight:400;font-size:20px}
+#ai-cyber .shell{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:40px;align-items:center}
+#ai-cyber .cy-index{margin:0}
+#ai-cyber .cy-index ul{grid-template-columns:1fr}
+a.aic-hot{display:block}
+.cy-two-index{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:28px}
+.cy-sol-intro h1{font-size:clamp(34px,4.4vw,60px);margin:10px 0 16px}
+.cy-sol-intro .crumbs{font-family:var(--mono);font-size:11px;color:var(--muted);margin-bottom:22px}
+.cy-sol{position:relative}
+.cy-sol .cy-num{font:500 13px var(--mono);color:var(--cyan)}
+.aic-panel{scroll-margin-top:100px}
+.cy-top{display:inline-block;margin-top:18px;font:500 12px var(--mono);color:var(--cyan)}
+.cy-sol-cta{border:1px solid var(--line);padding:clamp(24px,4vw,48px);background:#151f28}
+.cy-sol-cta div{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:18px}
+.cy-back{color:var(--cyan);font:500 13px var(--mono);margin-left:8px}
+@media(max-width:1000px){#ai-cyber .shell,.cy-two-index{grid-template-columns:1fr}.cy-index ul{grid-template-columns:1fr}}
