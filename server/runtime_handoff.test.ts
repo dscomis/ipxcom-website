@@ -4,10 +4,11 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 
 const projectRoot = path.resolve(process.cwd());
-const checker = "/home/ubuntu/runtime-check/check_runtime_handoff.cjs";
+// Recovered from Manus (Dec 8, 2026 handoff); built-in Node modules only.
+const checker = path.join(projectRoot, "scripts/runtime-check/check_runtime_handoff.cjs");
 
 describe("runtime handoff corrections", () => {
-  it("passes the supplied VM media and i18n runtime harness", () => {
+  it("passes the recovered video-language and i18n runtime checks", () => {
     const output = execFileSync(process.execPath, [checker, projectRoot], { encoding: "utf8" });
     expect(output).toContain("PASS saved Chinese initializes Chinese audio without autoplay");
     expect(output).toContain("PASS rapid swaps preserve scene and previously playing state");

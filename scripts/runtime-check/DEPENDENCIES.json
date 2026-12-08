@@ -1,0 +1,12 @@
+{
+  "entrypoint": "check_runtime_handoff.cjs",
+  "recovered_original": true,
+  "tested_node_version": "22.23.4",
+  "npm_dependencies": [],
+  "node_builtin_modules": ["fs", "vm", "assert/strict", "path"],
+  "project_file_inputs": ["client/public/i18n.js", "client/public/video-intro.js"],
+  "fixtures": "DOM, events, storage and video mocks are embedded in check_runtime_handoff.cjs",
+  "sample_media_required": false,
+  "cli": "node check_runtime_handoff.cjs PATH_TO_PROJECT_ROOT",
+  "project_dependencies": "../project/package.json and ../project/pnpm-lock.yaml"
+}
