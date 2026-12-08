@@ -13,7 +13,7 @@ PUB = os.path.join(ROOT, "client", "public")
 SITE = "https://www.ipxcom.com"
 DATE = "2026-12-06"
 DATE_H = "December 6, 2026"
-V = "content-20261206"
+V = "content-20261208"
 docs = json.load(open(os.path.join(ROOT, "content", "eng-library", "docs.json")))
 CATS = ["AI & Cyber Security", "SCADA & Monitoring", "Field Communications", "Inspection & Mapping",
         "Security & Site Awareness", "AI & Operational Data", "Systems Integration", "Local Workforce & Support", "Past Performance"]
@@ -26,7 +26,7 @@ SERVICE = {
     "Security & Site Awareness": ("/cyber/", "Explore AI cyber defense"),
     "Systems Integration": ("/solutions/", "See recovery solutions"),
     "Local Workforce & Support": ("/infrastructure/", "Explore infrastructure recovery"),
-    "Past Performance": ("/performance/", "See past performance"),
+    "Past Performance": ("/past-performance/", "See past performance"),
 }
 e = html.escape
 
@@ -53,7 +53,7 @@ def body_md(md):
 def page(title, desc, path, main, extra_head="", og_image="/media/b00cf9633f-hero_23add95d_90fdb100.webp", robots="index,follow,max-image-preview:large", nav=None):
     url = SITE + path
     navs = [("/infrastructure/", "Recovery"), ("/vsat/", "VSAT Network"), ("/solutions/", "Solutions"), ("/telecom/", "Telecom"),
-            ("/cyber/", "Cyber Security"), ("/library/", "Engineering Library"), ("/blog/", "Blog"), ("/performance/", "Past Performance")]
+            ("/cyber/", "Cyber Security"), ("/library/", "Engineering Library"), ("/blog/", "Blog"), ("/past-performance/", "Past Performance")]
     nav_html = "".join(f'<a{" aria-current=\"page\"" if nav == h else ""} href="{h}">{t}</a>' for h, t in navs)
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>{e(title)}</title><meta content="{e(desc)}" name="description"/><meta content="#0f1419" name="theme-color"/><meta content="website" property="og:type"/><meta content="IPXCOM" property="og:site_name"/><meta content="{e(title)}" property="og:title"/><meta content="{e(desc)}" property="og:description"/><meta content="{SITE}{og_image}" property="og:image"/><meta property="og:url" content="{url}"/><meta content="summary_large_image" name="twitter:card"/><meta content="{e(title)}" name="twitter:title"/><meta content="{e(desc)}" name="twitter:description"/><meta content="{SITE}{og_image}" name="twitter:image"/><link rel="canonical" href="{url}"/><meta name="robots" content="{robots}"/><link href="/favicon.svg" rel="icon"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800;900&amp;family=Roboto:wght@400;500;700&amp;family=Fira+Code:wght@400;500&amp;display=swap" rel="stylesheet"/><link href="/styles.css?v=ai-defense-20261121" rel="stylesheet"/><link href="/update.css?v=homepage-8-slides-20261118" rel="stylesheet"/><link href="/content.css?v={V}" rel="stylesheet"/><script defer="" src="/site.js?v=f2c143fe661e"></script><script defer="" src="/i18n.js?v=fork-cyber-20261206d"></script>{extra_head}</head><body><a class="skip-link" href="#main">Skip to content</a><div class="topbar"><div class="shell"><span>FIELD ENGINEERING <b>·</b> SYSTEMS INTEGRATION <b>·</b> GLOBAL SUPPORT</span><div><a href="mailto:Sales@IPXCOM.COM">Sales@IPXCOM.COM</a><a href="tel:+17132999928">Call IPXCOM 713 299 9928</a></div></div></div><header class="site-header"><div class="shell header-inner"><a aria-label="IPXCOM Home" class="brand" href="/"><span class="brand-name">IPXCOM</span><span class="brand-caption">OPERATIONAL INFRASTRUCTURE</span></a><button aria-controls="main-nav" aria-expanded="false" aria-label="Open navigation" class="menu-toggle"><span></span><span></span><span></span></button><nav aria-label="Main navigation" id="main-nav">{nav_html}<a class="button" href="/contact/">Get in touch <span aria-hidden="true">→</span></a></nav></div></header><main id="main">{main}</main>{FOOTER}
@@ -61,7 +61,7 @@ def page(title, desc, path, main, extra_head="", og_image="/media/b00cf9633f-her
 """
 
 
-FOOTER = """<footer><div class="shell footer-main"><div><a class="brand" href="/"><span class="brand-name">IPXCOM</span><span class="brand-caption">OPERATIONAL INFRASTRUCTURE</span></a><p>Field technology and engineering integration for the infrastructure reliable operations depend on.</p><a href="mailto:Sales@IPXCOM.COM">Email Sales@IPXCOM.COM</a><br/><a href="tel:+17132999928">Call IPXCOM 713 299 9928</a></div><div><h3>Recovery platform</h3><a href="/solutions/">Eleven recovery solutions</a><a href="/cyber/">Cyber security &amp; AI defense</a><a href="/library/">Engineering library</a><a href="/blog/">Blog</a><a href="/faq/">FAQ</a><a href="/performance/">Past &amp; present performance</a><a href="/contact/">Request an assessment</a></div><div><h3>IPXCOM</h3><a href="/about/">About the company</a><a href="/oil-gas/">Oil &amp; gas capabilities</a><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of use</a><p>2100 West Loop South, Suite 800<br/>Houston, Texas 77027</p></div></div><div class="shell footer-bottom"><span>© 2026 IPXCOM · Energy Infrastructure Recovery · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></span><span>ASSESS → STABILIZE → REPAIR → RECONNECT → MONITOR → OPERATE</span></div></footer>"""
+FOOTER = """<footer><div class="shell footer-main"><div><a class="brand" href="/"><span class="brand-name">IPXCOM</span><span class="brand-caption">OPERATIONAL INFRASTRUCTURE</span></a><p>Field technology and engineering integration for the infrastructure reliable operations depend on.</p><a href="mailto:Sales@IPXCOM.COM">Email Sales@IPXCOM.COM</a><br/><a href="tel:+17132999928">Call IPXCOM 713 299 9928</a></div><div><h3>Recovery platform</h3><a href="/solutions/">Eleven recovery solutions</a><a href="/cyber/">Cyber security &amp; AI defense</a><a href="/library/">Engineering library</a><a href="/blog/">Blog</a><a href="/faq/">FAQ</a><a href="/past-performance/">Past performance</a><a href="/contact/">Request an assessment</a></div><div><h3>IPXCOM</h3><a href="/about/">About the company</a><a href="/oil-gas/">Oil &amp; gas capabilities</a><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of use</a><p>2100 West Loop South, Suite 800<br/>Houston, Texas 77027</p></div></div><div class="shell footer-bottom"><span>© 2026 IPXCOM · Energy Infrastructure Recovery · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></span><span>ASSESS → STABILIZE → REPAIR → RECONNECT → MONITOR → OPERATE</span></div></footer>"""
 
 ORG = {"@type": "Organization", "@id": SITE + "/#organization", "name": "IPXCOM", "url": SITE + "/",
        "logo": SITE + "/media/logo_699bdf4a.png", "email": "Sales@IPXCOM.COM", "telephone": "+1-713-299-9928",
@@ -163,7 +163,7 @@ def slugify(s):
 # ---------------------------------------------------------------- FAQ
 GENERAL = [
     ("What does IPXCOM do?", "IPXCOM is a Houston-based field engineering and systems integration company. It builds, restores and maintains critical communications infrastructure (oilfield telecom, VSAT satellite networks, fiber, SCADA, radio and towers) and provides AI cyber defense, managed security services and clean ransomware recovery."),
-    ("Where is IPXCOM located and where does it work?", 'IPXCOM is headquartered at 2100 West Loop South, Suite 800, Houston, Texas 77027. Its teams have delivered work in more than 100 countries, including across Africa, the Middle East and Latin America. See <a href="/performance/">past performance</a>.'),
+    ("Where is IPXCOM located and where does it work?", 'IPXCOM is headquartered at 2100 West Loop South, Suite 800, Houston, Texas 77027. Its teams have delivered work in more than 100 countries, including across Africa, the Middle East and Latin America. See <a href="/past-performance/">past performance</a>.'),
     ("How long has IPXCOM been in business?", "IPXCOM has delivered communications infrastructure since 2001: 25 years of field engineering, including 248 installations for a United Nations-related global monitoring network."),
     ("What cyber security services does IPXCOM offer?", 'IPXCOM provides AI cyber defense and AI firewall solutions, software and hardware, managed security services, AI training, and clean recovery from ransomware. See <a href="/cyber/">Cyber Security</a>.'),
     ("Can IPXCOM restore a damaged or offline oilfield site?", 'Yes. IPXCOM assesses, stabilizes, repairs, reconnects and monitors damaged infrastructure: communications, SCADA, power and field networks. See <a href="/infrastructure/">infrastructure recovery</a>.'),

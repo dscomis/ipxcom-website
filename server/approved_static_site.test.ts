@@ -18,7 +18,7 @@ const liveNetworkCss = read(`${publicRoot}/live-network.css`);
 const i18n = read(`${publicRoot}/i18n.js`);
 const robots = read(`${publicRoot}/robots.txt`);
 const sitemap = read(`${publicRoot}/sitemap.xml`);
-const routes = ["vsat", "network", "solutions", "telecom", "cyber", "infrastructure", "library", "performance", "contact"];
+const routes = ["vsat", "network", "solutions", "telecom", "cyber", "infrastructure", "library", "past-performance", "contact"];
 
 describe("approved IPXCOM globe site", () => {
   it("uses the approved opening banner, versioned assets, and exact contact details", () => {
@@ -250,7 +250,7 @@ describe("approved IPXCOM globe site", () => {
     expect(nextSection).toBeGreaterThan(overview);
     expect(root).not.toContain('id="solutions"');
     expect(root).toContain('href="/solutions/"');
-    for (const route of ["/solutions/", "/library/", "/performance/", "/contact/"]) expect(root).toContain(`href="${route}"`);
+    for (const route of ["/solutions/", "/library/", "/past-performance/", "/contact/"]) expect(root).toContain(`href="${route}"`);
     expect(root).toContain('id="ipxnet-title"');
     const vsatPage = read("client/public/vsat/index.html");
     expect(vsatPage).toContain("Connect the field. Restore the operation.");
@@ -300,8 +300,8 @@ describe("approved IPXCOM globe site", () => {
     // interactive Global Manpower architecture now carries it alone.
     expect(root).not.toContain('id="manpower-continuation"');
     expect(root).not.toContain('id="recovery-workflow"');
-    expect(root).not.toContain('id="performance"');
-    expect(root).toContain('href="/performance/"');
+    expect(root).not.toContain('id="past-performance"');
+    expect(root).toContain('href="/past-performance/"');
     expect(root).toContain("Global Manpower");
     expect(updateCss).toContain(".manpower-process");
   });
