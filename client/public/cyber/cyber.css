@@ -124,3 +124,32 @@ a.aic-hot{display:block}
 @media(max-width:1000px){#ai-cyber .shell,.cy-two-index{grid-template-columns:1fr}.cy-index ul{grid-template-columns:1fr}}
 
 .cy-vault{margin:10px 0 22px}.cy-vault img{display:block;width:100%;height:auto;border:1px solid rgba(54,197,240,.35);box-shadow:0 0 28px rgba(54,197,240,.18)}
+/* Start with one site (Dec 8): four layers + training & advisory */
+.cy-start{align-items:start}
+.cy-four{margin:22px 0 26px}
+.cy-four a{align-items:flex-start;padding:12px 4px}
+.cy-four a i{margin-top:7px}
+.cy-four a span em{font:500 12px var(--mono);color:var(--c);font-style:normal;margin-right:8px}
+.cy-four a span small{display:block;font:400 14px/1.5 Roboto,Arial,sans-serif;color:var(--muted);margin-top:4px}
+.cy-four a b{margin-top:2px}
+.cy-adv{border-top:3px solid #2ecc71;display:flex;flex-direction:column;gap:12px}
+.cy-adv h3{font-size:clamp(22px,2.4vw,30px);margin:4px 0 0}
+.cy-adv h3 em{color:#2ecc71;font-style:normal}
+.cy-adv p{margin:0}
+.cy-adv-list{list-style:none;margin:6px 0 0;padding:0}
+.cy-adv-list li{padding:12px 0;border-top:1px solid var(--line)}
+.cy-adv-list b{display:block;color:var(--white);font-size:16px}
+.cy-adv-list span{display:block;font-size:14px;color:var(--muted);margin-top:3px;line-height:1.55}
+.cy-adv-foot{font:500 12px var(--mono);color:#2ecc71}
+.cy-lead{font-size:19px;line-height:1.6;color:var(--white)}
+#training-advisory h3{margin-top:22px}
+.adv-gap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:22px 0 8px}
+.adv-gap div{border:1px solid var(--line);border-top:2px solid #ff5a4e;padding:16px;background:rgba(255,255,255,.02)}
+.adv-gap b{display:block;color:var(--white);margin-bottom:6px}
+.adv-gap span{font-size:14px;color:var(--muted);line-height:1.55}
+.adv-caps{list-style:none;padding:0;margin:14px 0 8px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.adv-caps li{border:1px solid var(--line);padding:14px 16px;font-size:14px;color:var(--muted);line-height:1.55}
+.adv-caps b{display:block;color:#2ecc71;font-size:15px;margin-bottom:4px}
+.adv-list{margin:8px 0 14px;padding-left:20px}
+.adv-list li{margin-bottom:6px}
+@media(max-width:800px){.adv-gap,.adv-caps{grid-template-columns:1fr}}
