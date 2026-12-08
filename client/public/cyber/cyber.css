@@ -153,3 +153,16 @@ a.aic-hot{display:block}
 .adv-list{margin:8px 0 14px;padding-left:20px}
 .adv-list li{margin-bottom:6px}
 @media(max-width:800px){.adv-gap,.adv-caps{grid-template-columns:1fr}}
+/* Why it's critical (Dec 8) */
+.cy-why{display:inline-flex;align-items:center;gap:14px;border:1px solid #ff5a4e;border-left:3px solid #ff5a4e;padding:8px 16px;min-height:48px;color:var(--white);text-decoration:none;background:rgba(255,90,78,.06);transition:background .2s}
+.cy-why:hover{background:rgba(255,90,78,.16)}
+.cy-why .cy-label{display:block;color:#ff5a4e;margin:0;font-size:10px}
+.cy-why b{display:block;font-size:15px}
+.cy-why-arrow{color:#ff5a4e;font-size:20px}
+.cy-why span:first-child+b{margin-top:2px}
+.why-cmp{list-style:none;padding:0;margin:14px 0 18px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.why-cmp li{border:1px solid var(--line);border-top:2px solid #ff5a4e;padding:16px;font-size:15px;color:var(--muted);line-height:1.6}
+.why-cmp b{display:block;color:var(--white);font-size:16px;margin-bottom:6px}
+@media(max-width:800px){.why-cmp{grid-template-columns:1fr}}
+.cy-why-t{display:flex;flex-direction:column;gap:3px;flex:1}
+.aic-panel .why-cmp{padding-left:0!important;margin-left:0!important}
