@@ -3,7 +3,7 @@ import { useEffect } from 'react';
 import { Building2, Settings, Brain, Shield, Wifi, Phone, ArrowRight, CheckCircle2, Satellite, Radio, Server, Lock, Signal } from 'lucide-react';
 
 const CYBER_IMG = 'https://d2xsxph8kpxj0f.cloudfront.net/310519663048247780/YN8Q6rhaLnbX2kFKG4vuZz/cybersecurity-MPtsqmUdQJ9GEzBzVk4yWr.webp';
-const COMMAND_IMG = 'https://d2xsxph8kpxj0f.cloudfront.net/310519663048247780/YN8Q6rhaLnbX2kFKG4vuZz/command-center-PT9qib9nUkAaQF77QHVJH2.webp';
+const COMMAND_IMG = '/media/legacy/ipxcom-operations-command-center.webp';
 const SATELLITE_IMG = 'https://d2xsxph8kpxj0f.cloudfront.net/310519663048247780/YN8Q6rhaLnbX2kFKG4vuZz/satellite-vsat-MHUyx5ckVikra8ySwW4Hbc.webp';
 const IOT_IMG = 'https://d2xsxph8kpxj0f.cloudfront.net/310519663048247780/YN8Q6rhaLnbX2kFKG4vuZz/iot-sensors-VH2Pvp2vru7q2A4DAhK2Su.webp';
 

@@ -1,9 +1,9 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 
-const IMG_HERO   = 'https://d2xsxph8kpxj0f.cloudfront.net/310519663048247780/YN8Q6rhaLnbX2kFKG4vuZz/sQSoUT4NleXQ_c360d15d.jpg';
-const IMG_SCADA  = 'https://d2xsxph8kpxj0f.cloudfront.net/310519663048247780/YN8Q6rhaLnbX2kFKG4vuZz/aZLFFBK0P0vD_b907e6ab.jpg';
-const IMG_OILGAS = 'https://d2xsxph8kpxj0f.cloudfront.net/310519663048247780/YN8Q6rhaLnbX2kFKG4vuZz/pasted_file_dzPu7i_image_54f2d22a.png';
+const IMG_HERO   = '/media/b00cf9633f-hero_23add95d_90fdb100.webp';
+const IMG_SCADA  = '/media/legacy/ipxcom-scada-control-room.webp';
+const IMG_OILGAS = '/media/legacy/ipxcom-oilgas-field-construction.webp';
 
 const SERVICES = [
   'Cyber Security and Networks',
