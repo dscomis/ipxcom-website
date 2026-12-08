@@ -15,7 +15,7 @@ ROOT = bc.ROOT
 D = json.load(open(os.path.join(ROOT, "content", "past-performance.json")))
 
 STATS = [("25+", "Years of operations"), ("100", "Countries served"), ("248", "UN CTBTO sites installed"),
-         ("80M+", "Emergency calls handled · Lagos 767"), ("2014", "Northrop Grumman Supplier Excellence Award"),
+         ("50M+", "Emergency calls a year · Lagos 767"), ("2014", "Northrop Grumman Supplier Excellence Award"),
          ("7 yrs", "US Army Blue Force Tracking contractor")]
 
 ORGS = ["Northrop Grumman", "US Army", "Comtech", "ViaSat", "United Nations CTBTO", "Hughes Network Systems", "SpaceX",
