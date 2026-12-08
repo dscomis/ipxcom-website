@@ -318,10 +318,10 @@ export default function MiddleEastHome() {
                 </span>
               </Link>
               <a
-                href="tel:+17133575600"
+                href="tel:+17132999928"
                 className="inline-flex items-center gap-2 border border-[#c8a84b] text-[#c8a84b] px-8 py-4 font-bold text-lg hover:bg-[#c8a84b]/10 transition-colors"
               >
-                <Phone className="w-5 h-5" /> +1 713-357-5600
+                <Phone className="w-5 h-5" /> +1 713-299-9928
               </a>
             </div>
           </div>
@@ -607,10 +607,10 @@ export default function MiddleEastHome() {
               </span>
             </Link>
             <a
-              href="tel:+17133575600"
+              href="tel:+17132999928"
               className="inline-flex items-center gap-2 border-2 border-black text-black px-10 py-5 font-bold text-xl hover:bg-black/10 transition-colors"
             >
-              <Phone className="w-6 h-6" /> +1 713-357-5600
+              <Phone className="w-6 h-6" /> +1 713-299-9928
             </a>
           </div>
         </div>
@@ -640,7 +640,7 @@ export default function MiddleEastHome() {
               <div className="space-y-2 text-sm text-gray-500">
                 <div>IPXCOM Technology Group</div>
                 <div>Houston, Texas USA</div>
-                <a href="tel:+17133575600" className="text-[#c8a84b] hover:underline block">+1 713-357-5600</a>
+                <a href="tel:+17132999928" className="text-[#c8a84b] hover:underline block">+1 713-299-9928</a>
                 <a href="mailto:middleeast@ipxcom.com" className="text-[#c8a84b] hover:underline block">middleeast@ipxcom.com</a>
               </div>
             </div>

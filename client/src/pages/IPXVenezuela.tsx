@@ -344,7 +344,7 @@ export default function IPXVenezuela() {
               </Link>
             </div>
             <p style={{ color: '#475569', fontSize: '0.8rem', marginTop: '1.5rem' }}>
-              EMAIL: Sales@ipxcom.com &nbsp;·&nbsp; PHONE: +1 (713) 357-5600
+              EMAIL: Sales@ipxcom.com &nbsp;·&nbsp; PHONE: +1 (713) 299-9928
             </p>
           </div>
         </div>

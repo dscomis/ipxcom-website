@@ -319,7 +319,7 @@ export default function Contact() {
               <div className="space-y-2 text-sm">
                 <div className="flex items-center gap-3">
                   <span className="text-[#00d9ff] font-mono w-12">Main</span>
-                  <a href="tel:+17133575600" className="text-white hover:text-[#00d9ff] transition-colors">+1 (713) 357-5600</a>
+                  <a href="tel:+17132999928" className="text-white hover:text-[#00d9ff] transition-colors">+1 (713) 299-9928</a>
                 </div>
                 <div className="flex items-center gap-3">
                   <span className="text-[#00d9ff] font-mono w-12">Cell</span>
@@ -327,7 +327,7 @@ export default function Contact() {
                 </div>
                 <div className="flex items-center gap-3">
                   <span className="text-[#00d9ff] font-mono w-12">Fax</span>
-                  <span className="text-gray-400">+1 (713) 583-8298</span>
+                  <span className="text-gray-400">+1 (713) 299-9928</span>
                 </div>
                 <div className="flex items-center gap-3">
                   <span className="text-[#00d9ff] font-mono w-12">Email</span>

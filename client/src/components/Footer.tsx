@@ -56,7 +56,7 @@ export default function Footer() {
               <p className="font-['Fira_Code']">25+ years, zero breaches</p>
               <p>2100 West Loop South, Suite 800</p>
               <p>Houston, Texas 77027</p>
-              <a href="tel:+17133575600" className="block hover:text-[#00d9ff] transition-colors">+1 (713) 357-5600</a>
+              <a href="tel:+17132999928" className="block hover:text-[#00d9ff] transition-colors">+1 (713) 299-9928</a>
               <a href="mailto:Sales@ipxcom.com" className="block hover:text-[#00d9ff] transition-colors">Sales@ipxcom.com</a>
             </div>
           </div>

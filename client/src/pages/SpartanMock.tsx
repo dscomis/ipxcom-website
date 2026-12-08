@@ -550,7 +550,7 @@ export default function SpartanMock() {
                   <div style={{ width: 36, height: 36, background: 'rgba(0,217,255,0.1)', border: '1px solid rgba(0,217,255,0.3)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                     <Phone style={{ color: '#00d9ff', width: 16, height: 16 }} />
                   </div>
-                  <a href="tel:+17133575600" style={{ color: '#94a3b8', fontSize: '0.9rem', textDecoration: 'none' }}>+1 (713) 357-5600</a>
+                  <a href="tel:+17132999928" style={{ color: '#94a3b8', fontSize: '0.9rem', textDecoration: 'none' }}>+1 (713) 299-9928</a>
                 </div>
                 <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
                   <div style={{ width: 36, height: 36, background: 'rgba(0,217,255,0.1)', border: '1px solid rgba(0,217,255,0.3)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>

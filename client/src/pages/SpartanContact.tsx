@@ -374,8 +374,8 @@ export default function SpartanContact() {
                 </div>
                 <div>
                   <div className="text-xs text-gray-500 font-['Fira_Code'] tracking-wider uppercase mb-1">Phone</div>
-                  <a href="tel:+17133575600" className="text-[#00d9ff] hover:text-white transition-colors">
-                    +1 (713) 357-5600
+                  <a href="tel:+17132999928" className="text-[#00d9ff] hover:text-white transition-colors">
+                    +1 (713) 299-9928
                   </a>
                 </div>
                 <div className="pt-2 border-t border-[#ffffff]/5">

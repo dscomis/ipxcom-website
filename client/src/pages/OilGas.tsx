@@ -432,7 +432,7 @@ export default function OilGas() {
             </Link>
           </div>
           <p style={{ color: '#475569', fontSize: '0.8rem' }}>
-            EMAIL: Sales@ipxcom.com &nbsp;·&nbsp; PHONE: +1 (713) 357-5600 &nbsp;·&nbsp; WEB: www.ipxcom.com
+            EMAIL: Sales@ipxcom.com &nbsp;·&nbsp; PHONE: +1 (713) 299-9928 &nbsp;·&nbsp; WEB: www.ipxcom.com
           </p>
         </div>
       </section>
