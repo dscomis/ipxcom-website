@@ -1,0 +1,222 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* ------------------------------------------------------------------
+   Spartan Buildings design tokens
+   Mission-critical industrial brutalism: near-black navy grounds,
+   steel hairlines, one Spartan Green signal colour.
+   ------------------------------------------------------------------ */
+@theme {
+  --color-ink: #05080e;
+  --color-ink-2: #0a1119;
+  --color-ink-3: #101a24;
+  --color-ink-4: #16232f;
+  --color-line: #1d2a38;
+  --color-line-2: #2c3e52;
+  --color-fg: #e9eff5;
+  --color-fg-dim: #93a3b4;
+  --color-fg-mute: #64748b;
+  --color-brand: #4ade80;
+  --color-brand-deep: #16a34a;
+  --color-brand-pale: #bbf7d0;
+  --color-amber: #f5a524;
+
+  --font-display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* aliases required by the starter component library */
+  --color-background: var(--color-ink);
+  --color-foreground: var(--color-fg);
+  --color-border: var(--color-line);
+  --color-input: var(--color-line);
+  --color-ring: var(--color-brand);
+  --color-card: var(--color-ink-2);
+  --color-card-foreground: var(--color-fg);
+  --color-popover: var(--color-ink-2);
+  --color-popover-foreground: var(--color-fg);
+  --color-primary: var(--color-brand);
+  --color-primary-foreground: #04120a;
+  --color-secondary: var(--color-ink-3);
+  --color-secondary-foreground: var(--color-fg);
+  --color-muted: var(--color-ink-3);
+  --color-muted-foreground: var(--color-fg-dim);
+  --color-accent: var(--color-ink-3);
+  --color-accent-foreground: var(--color-fg);
+  --color-destructive: #ef4444;
+  --color-destructive-foreground: #ffffff;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-line);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--color-ink);
+    color: var(--color-fg);
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.03;
+    color: #ffffff;
+  }
+
+  ::selection {
+    background: var(--color-brand);
+    color: #04120a;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  a[href] {
+    cursor: pointer;
+  }
+}
+
+@layer components {
+  .container {
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+
+  .flex {
+    min-height: 0;
+    min-width: 0;
+  }
+
+  @media (min-width: 640px) {
+    .container {
+      padding-left: 1.75rem;
+      padding-right: 1.75rem;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .container {
+      padding-left: 2.5rem;
+      padding-right: 2.5rem;
+      max-width: 1380px;
+    }
+  }
+
+  /* Monospace micro-label: the site's signature typographic device */
+  .stamp {
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    line-height: 1.4;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--color-fg-mute);
+  }
+
+  .stamp-brand {
+    color: var(--color-brand);
+  }
+
+  /* Display headline scale */
+  .display {
+    font-family: var(--font-display);
+    font-weight: 900;
+    letter-spacing: -0.03em;
+    line-height: 0.98;
+    text-transform: none;
+  }
+
+  .hairline {
+    border-top: 1px solid var(--color-line);
+  }
+
+  .grid-lines {
+    background-image: linear-gradient(
+      to right,
+      rgba(255, 255, 255, 0.035) 1px,
+      transparent 1px
+    );
+    background-size: 25% 100%;
+  }
+
+  .noise {
+    background-image: radial-gradient(
+        circle at 20% 0%,
+        rgba(74, 222, 128, 0.07),
+        transparent 55%
+      ),
+      radial-gradient(circle at 85% 10%, rgba(74, 222, 128, 0.05), transparent 50%);
+  }
+
+  .link-underline {
+    background-image: linear-gradient(var(--color-brand), var(--color-brand));
+    background-repeat: no-repeat;
+    background-size: 0% 1px;
+    background-position: 0 100%;
+    transition: background-size 0.22s ease-out, color 0.22s ease-out;
+  }
+
+  .link-underline:hover {
+    background-size: 100% 1px;
+  }
+
+  .spec-table th {
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--color-fg-mute);
+    font-weight: 500;
+  }
+
+  .spec-table td,
+  .spec-table th {
+    padding: 0.7rem 1rem;
+    border-bottom: 1px solid var(--color-line);
+    vertical-align: top;
+  }
+
+  .spec-table tbody tr:hover {
+    background: rgba(74, 222, 128, 0.04);
+  }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+  }
+
+  .reveal.is-visible {
+    opacity: 1;
+    transform: none;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .reveal {
+      opacity: 1;
+      transform: none;
+      transition: none;
+    }
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}

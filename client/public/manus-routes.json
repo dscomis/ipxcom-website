@@ -1,0 +1,28 @@
+{
+  "routes": [
+    { "path": "/", "title": "Home" },
+    { "path": "/film", "title": "The Spartan Buildings Film" },
+    { "path": "/about", "title": "Who We Are" },
+    { "path": "/services", "title": "Services" },
+    { "path": "/services/sustainability-consulting", "title": "Sustainability Consulting" },
+    { "path": "/services/leed-certification", "title": "LEED Certification Consulting" },
+    { "path": "/services/sip-building-envelope", "title": "SIP Building Envelope" },
+    { "path": "/services/green-roofing", "title": "Green Roofing & Roof Systems" },
+    { "path": "/services/windows-doors", "title": "Windows & Doors" },
+    { "path": "/services/smart-buildings", "title": "Smart Buildings" },
+    { "path": "/services/3d-architecture", "title": "3D Architecture & Engineering Design" },
+    { "path": "/products", "title": "Products" },
+    { "path": "/products/solar-panels", "title": "Solar Panels" },
+    { "path": "/products/battery-units", "title": "Battery Units" },
+    { "path": "/products/wind", "title": "Wind" },
+    { "path": "/products/packages", "title": "Packages & Systems" },
+    { "path": "/process", "title": "Process" },
+    { "path": "/certifications", "title": "Certifications" },
+    { "path": "/leed-points", "title": "LEED Points & Categories" },
+    { "path": "/faq", "title": "FAQ" },
+    { "path": "/contact", "title": "Contact" },
+    { "path": "/quote", "title": "Request a Quote" },
+    { "path": "/privacy", "title": "Privacy Policy" },
+    { "path": "/terms", "title": "Terms of Service" }
+  ]
+}
