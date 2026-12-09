@@ -135,4 +135,4 @@ details p{font-size:15px;line-height:1.75}
 .pp-feature-p{font-size:14px;line-height:1.6;color:var(--muted)}
 .pp-feature-l{font:500 12px var(--mono);color:#22c7e0;margin-top:4px}
 @media(max-width:900px){.pp-hero{grid-template-columns:1fr}}
-.pp-feature img{max-height:190px;object-fit:cover}.pp-hero{padding-bottom:28px}
+.pp-feature img{max-height:210px;object-fit:cover}.pp-hero{padding-bottom:28px}

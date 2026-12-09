@@ -92,7 +92,7 @@ def build():
                     "From Baghdad reconstruction to SpaceX telemetry in Gabon, from UN nuclear-test monitoring to Lagos emergency services, IPXCOM has delivered mission-critical communications in the world's most demanding environments for over 25 years.")
     feature = ('<a class="pp-feature" href="#lambda-energy"><span class="pp-feature-k">FEATURED PROJECT</span>'
                '<strong>Lambda Energy Resources</strong><em>SCADA online databases</em>'
-               '<img src="/media/legacy/ipxcom-scada-online-databases.webp" alt="SCADA operations graphic" width="398" height="283"/>'
+               '<img src="/media/legacy/ipxcom-scada-online-databases.webp?v=2" alt="SCADA hub linking oil wells, tanks, radio towers, satellite and solar field assets" width="1200" height="675"/>'
                '<span class="pp-feature-p">After the Merit Energy acquisition, IPXCOM moved Lambda\'s SCADA monitoring, field data and operating systems into AWS-hosted online databases, and its programming team has maintained them since.</span>'
                '<span class="pp-feature-l">Read the project →</span></a>')
     hero = hero.replace('<section class="page-intro shell">', '<section class="page-intro shell pp-hero"><div>', 1).replace('</section>', '</div>' + feature + '</section>', 1)
