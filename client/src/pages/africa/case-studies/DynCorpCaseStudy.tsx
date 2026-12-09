@@ -206,9 +206,9 @@ export default function DynCorpCaseStudy() {
                 <MessageCircle className="w-5 h-5" /> START PROJECT QUALIFICATION
               </button>
             </Link>
-            <a href="tel:+17133575600">
+            <a href="tel:+17132999928">
               <button className="flex items-center gap-2 border border-[#f59e0b]/40 text-[#f59e0b] px-8 py-4 font-bold text-sm hover:border-[#f59e0b] hover:bg-[#f59e0b]/5 transition-colors">
-                <Phone className="w-4 h-4" /> +1 (713) 357-5600
+                <Phone className="w-4 h-4" /> +1 (713) 299-9928
               </button>
             </a>
           </div>

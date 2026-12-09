@@ -2,8 +2,8 @@ import { Link } from 'wouter';
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
 
-const IMG_SCADA   = 'https://d2xsxph8kpxj0f.cloudfront.net/310519663048247780/YN8Q6rhaLnbX2kFKG4vuZz/aZLFFBK0P0vD_b907e6ab.jpg';
-const IMG_OILRIG  = 'https://d2xsxph8kpxj0f.cloudfront.net/310519663048247780/YN8Q6rhaLnbX2kFKG4vuZz/sQSoUT4NleXQ_c360d15d.jpg';
+const IMG_SCADA   = '/media/legacy/ipxcom-scada-control-room.webp';
+const IMG_OILRIG  = '/media/b00cf9633f-hero_23add95d_90fdb100.webp';
 const IMG_OILGAS  = 'https://d2xsxph8kpxj0f.cloudfront.net/310519663048247780/YN8Q6rhaLnbX2kFKG4vuZz/oilgas-hero-9T8NdjQ3tx7Cm7TexkHk7Y.webp';
 
 export default function LambdaEnergy() {

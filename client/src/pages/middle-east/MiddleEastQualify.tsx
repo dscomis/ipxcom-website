@@ -41,7 +41,7 @@ export default function MiddleEastQualify() {
         {
           role: "assistant",
           content:
-            "Thank you for your inquiry. Our Middle East team will contact you directly. Please call +1 713-357-5600 or email middleeast@ipxcom.com for immediate assistance.",
+            "Thank you for your inquiry. Our Middle East team will contact you directly. Please call +1 713-299-9928 or email middleeast@ipxcom.com for immediate assistance.",
         },
       ]);
       setIsLoading(false);
@@ -86,8 +86,8 @@ export default function MiddleEastQualify() {
           <span className="text-[#c8a84b]/40">|</span>
           <span className="text-white font-bold">Project Qualifier</span>
         </div>
-        <a href="tel:+17133575600" className="flex items-center gap-2 text-[#c8a84b] text-sm hover:underline">
-          <Phone className="w-4 h-4" /> +1 713-357-5600
+        <a href="tel:+17132999928" className="flex items-center gap-2 text-[#c8a84b] text-sm hover:underline">
+          <Phone className="w-4 h-4" /> +1 713-299-9928
         </a>
       </nav>
 
@@ -130,8 +130,8 @@ export default function MiddleEastQualify() {
             <div className="border border-green-500/40 bg-green-500/10 p-6">
               <div className="text-green-400 font-bold mb-2">Escalated to IPX Team</div>
               <p className="text-gray-400 text-sm">Your project has been flagged as high-priority. Expect a call from our Middle East team within 2 hours.</p>
-              <a href="tel:+17133575600" className="mt-3 flex items-center gap-2 text-[#c8a84b] text-sm hover:underline">
-                <Phone className="w-4 h-4" /> Call now: 713-357-5600
+              <a href="tel:+17132999928" className="mt-3 flex items-center gap-2 text-[#c8a84b] text-sm hover:underline">
+                <Phone className="w-4 h-4" /> Call now: 713-299-9928
               </a>
             </div>
           )}

@@ -17,7 +17,7 @@ const stats = [
   { value: "25+", label: "Years of Operations", icon: Calendar },
   { value: "100", label: "Countries Served", icon: Globe },
   { value: "248", label: "UN CTBTO Sites Installed", icon: Satellite },
-  { value: "80M+", label: "Emergency Calls / Year", icon: Phone },
+  { value: "50M+", label: "Emergency Calls / Year", icon: Phone },
   { value: "3,000+", label: "Competitors Beaten (NG Award)", icon: Award },
   { value: "7 Yrs", label: "US Army BFT Contractor", icon: Shield },
 ];
@@ -301,7 +301,7 @@ const projectCards: ProjectCard[] = [
     region: "Nigeria",
     regionColor: "#22c55e",
     scope:
-      "15-year operation of Nigeria's largest emergency call center. AltiGen call center platform. Over 80 million emergency calls handled. Never experienced downtime. Full Microsoft stack with IPX end-to-end support.",
+      "15-year operation of Nigeria's largest emergency call center. AltiGen call center platform. More than 50 million emergency calls a year. Never experienced downtime. Full Microsoft stack with IPX end-to-end support.",
     tech: [
       "AltiGen Call Center",
       "Microsoft Server",
@@ -941,10 +941,10 @@ region: "Global (UN CTBTO)",
               Start a Conversation <ArrowRight className="w-5 h-5" />
             </Link>
             <a
-              href="tel:7133575600"
+              href="tel:7132999928"
               className="inline-flex items-center gap-2 px-8 py-4 border border-[#00d9ff]/40 text-[#00d9ff] hover:border-[#00d9ff] transition-colors"
             >
-              <Phone className="w-5 h-5" /> 713-357-5600
+              <Phone className="w-5 h-5" /> 713-299-9928
             </a>
           </div>
         </div>

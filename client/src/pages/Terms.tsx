@@ -57,7 +57,7 @@ export default function Terms() {
               <p className="text-white">IPXCOM LLC — Legal Department</p>
               <p>Houston, Texas, USA</p>
               <p><a href="mailto:engineering@ipxcom.com" className="text-[#00d9ff]">engineering@ipxcom.com</a></p>
-              <p><a href="tel:+17133575600" className="text-[#00d9ff]">+1 (713) 357-5600</a></p>
+              <p><a href="tel:+17132999928" className="text-[#00d9ff]">+1 (713) 299-9928</a></p>
             </div>
           </section>
         </div>

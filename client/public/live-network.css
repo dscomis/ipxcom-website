@@ -93,7 +93,7 @@ html,body{margin:0;background:#10171d}
 @media (max-width:600px){#ipxcom-live-network .wrap{padding:0 16px}
 #ipxcom-live-network .techs{grid-template-columns:repeat(2,1fr)}
 #ipxcom-live-network .hud-grid b{font-size:24px}}
-@media (prefers-reduced-motion:reduce){#ipxcom-live-network .flow,#ipxcom-live-network .ring,#ipxcom-live-network .bob,#ipxcom-live-network .hover,#ipxcom-live-network .rock,#ipxcom-live-network .star,#ipxcom-live-network .led{animation:none}
+@media (prefers-reduced-motion:reduce){
 #ipxcom-live-network .ring{opacity:.25;transform:scale(.6)}}
 
 /* IPXCOM reference-site finish: charcoal, cyan, squared geometry. */
@@ -177,8 +177,16 @@ html,body{margin:0;background:#10171d}
   #ipxcom-live-network .network-actions {gap:12px}
   #ipxcom-live-network .scope-note {font-size:11px}
 }
+/* The diagram keeps moving for visitors whose system asks for reduced motion
+   (owner's choice, Dec 6), but at roughly a third of the normal speed. */
 @media(prefers-reduced-motion:reduce) {
-  #ipxcom-live-network *, #ipxcom-live-network *::before, #ipxcom-live-network *::after {animation:none!important;transition:none!important}
+  #ipxcom-live-network .flow{animation:ipxnet-dash 3.3s linear infinite!important}
+  #ipxcom-live-network .ring{animation:ipxnet-ring 9s linear infinite!important}
+  #ipxcom-live-network .bob{animation:ipxnet-bob 14s ease-in-out infinite!important}
+  #ipxcom-live-network .hover{animation:ipxnet-hov 6s ease-in-out infinite!important}
+  #ipxcom-live-network .led{animation:ipxnet-blink 3s steps(2,start) infinite!important}
+  #ipxcom-live-network .rock{animation:ipxnet-rock 7s ease-in-out infinite alternate!important}
+  #ipxcom-live-network .star{animation:ipxnet-tw 8s ease-in-out infinite!important}
 }
 
 /* Security and drone applications share the existing transport network. */
@@ -317,3 +325,17 @@ html,body{margin:0;background:#10171d}
 #ipxcom-live-network .leo-altitude{font-family:'JetBrains Mono';font-size:10px;letter-spacing:.1em;fill:#77ead6}
 #ipxcom-live-network .leo-note{font-family:'JetBrains Mono';font-size:8px;letter-spacing:.09em;fill:#7895a3}
 .power-detail-link{display:inline-flex;align-items:center;gap:.45rem;margin-top:1rem;color:#f5a524;border-bottom:1px solid rgba(245,165,36,.55);font:600 .72rem/1.2 'JetBrains Mono',monospace;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;padding-bottom:.35rem}.power-detail-link:hover,.power-detail-link:focus-visible{color:#fff;border-color:#fff}
+
+/* Solutions index (Dec 7): one clean list of links on every screen size; replaces the card grid. */
+#ipxcom-live-network .has-mobile-list{display:none!important}
+#ipxcom-live-network .mobile-solution-list{display:block!important;margin:12px 0 32px;border-top:1px solid rgba(255,255,255,.14)}
+#ipxcom-live-network .mobile-solution-list p{font:500 11px "Fira Code",monospace!important;letter-spacing:2px;color:#36c5f0;margin:20px 0 8px;text-transform:uppercase}
+#ipxcom-live-network .mobile-solution-list ul{list-style:none!important;margin:0!important;padding:0!important;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px}
+#ipxcom-live-network .mobile-solution-list li{margin:0!important;padding:0!important}
+#ipxcom-live-network .mobile-solution-list a{margin:0!important;display:flex;align-items:center;gap:14px;min-height:56px;padding:6px 4px!important;border-bottom:1px solid rgba(255,255,255,.12);color:#fff!important;font:500 17px/1.3 Roboto,Arial,sans-serif!important;letter-spacing:0!important;text-transform:none!important;text-decoration:none;transition:background .2s}
+#ipxcom-live-network .mobile-solution-list a:hover,#ipxcom-live-network .mobile-solution-list a:focus-visible{background:rgba(255,255,255,.04)}
+#ipxcom-live-network .mobile-solution-list a:hover span{color:var(--c)}
+#ipxcom-live-network .mobile-solution-list a i{width:10px;height:10px;flex:none;background:var(--c)}
+#ipxcom-live-network .mobile-solution-list a span{flex:1}
+#ipxcom-live-network .mobile-solution-list a b{color:var(--c);font-weight:400;font-size:20px}
+@media(max-width:760px){#ipxcom-live-network .mobile-solution-list ul{grid-template-columns:1fr}}

@@ -57,7 +57,7 @@ export default function AfricaQualify() {
       setIsTyping(false);
       setMessages(prev => [...prev, {
         role: 'assistant',
-        content: 'I apologize — I encountered a technical issue. Please call us directly at **+1 (713) 357-5600** or email **engineering@ipxcom.com** and we\'ll respond within 2 hours.',
+        content: 'I apologize — I encountered a technical issue. Please call us directly at **+1 (713) 299-9928** or email **engineering@ipxcom.com** and we\'ll respond within 2 hours.',
         timestamp: new Date(),
       }]);
     },
@@ -183,7 +183,7 @@ export default function AfricaQualify() {
             <CheckCircle2 className="w-5 h-5 text-[#10b981] flex-shrink-0 mt-0.5" />
             <div>
               <div className="text-[#10b981] font-bold text-sm mb-1">Your project has been escalated to a human specialist</div>
-              <div className="text-gray-400 text-sm">An IPXAFRICA specialist will contact you within 2 hours via your preferred channel. For urgent matters, call <a href="tel:+17133575600" className="text-[#f59e0b] font-bold">+1 (713) 357-5600</a>.</div>
+              <div className="text-gray-400 text-sm">An IPXAFRICA specialist will contact you within 2 hours via your preferred channel. For urgent matters, call <a href="tel:+17132999928" className="text-[#f59e0b] font-bold">+1 (713) 299-9928</a>.</div>
             </div>
           </div>
         )}
@@ -225,8 +225,8 @@ export default function AfricaQualify() {
                 </button>
               ))}
             </div>
-            <a href="tel:+17133575600" className="flex items-center gap-1.5 text-xs text-gray-600 hover:text-[#f59e0b] transition-colors font-mono">
-              <Phone className="w-3 h-3" /> +1 (713) 357-5600
+            <a href="tel:+17132999928" className="flex items-center gap-1.5 text-xs text-gray-600 hover:text-[#f59e0b] transition-colors font-mono">
+              <Phone className="w-3 h-3" /> +1 (713) 299-9928
             </a>
           </div>
         </div>

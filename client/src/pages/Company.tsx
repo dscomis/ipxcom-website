@@ -2,7 +2,7 @@ import { Link, useLocation } from 'wouter';
 import { useEffect } from 'react';
 import { CheckCircle2, Globe, Shield, Users, Zap, ArrowRight } from 'lucide-react';
 
-const COMMAND_IMG = 'https://d2xsxph8kpxj0f.cloudfront.net/310519663048247780/YN8Q6rhaLnbX2kFKG4vuZz/command-center-PT9qib9nUkAaQF77QHVJH2.webp';
+const COMMAND_IMG = '/media/legacy/ipxcom-operations-command-center.webp';
 
 const milestones = [
   { year:'1999', event:'IPXCOM founded — first oilfield SCADA deployment in the Gulf of Mexico' },

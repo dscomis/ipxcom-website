@@ -159,8 +159,8 @@ function Navigation() {
             <a href="mailto:Sales@ipxcom.com" className="flex items-center gap-1.5 hover:text-[#00d9ff] transition-colors">
               <Mail className="w-3 h-3 text-[#00d9ff]" /> Sales@ipxcom.com
             </a>
-            <a href="tel:+17133575600" className="flex items-center gap-1.5 hover:text-[#00d9ff] transition-colors">
-              <Phone className="w-3 h-3 text-[#00d9ff]" /> +1 (713) 357-5600
+            <a href="tel:+17132999928" className="flex items-center gap-1.5 hover:text-[#00d9ff] transition-colors">
+              <Phone className="w-3 h-3 text-[#00d9ff]" /> +1 (713) 299-9928
             </a>
           </div>
         </div>
@@ -263,7 +263,7 @@ function Footer() {
               </div>
               <div className="flex items-center gap-2 text-gray-400">
                 <Phone className="w-4 h-4 text-[#00d9ff] flex-shrink-0" />
-                <a href="tel:+17133575600" className="hover:text-[#00d9ff] transition-colors">+1 (713) 357-5600</a>
+                <a href="tel:+17132999928" className="hover:text-[#00d9ff] transition-colors">+1 (713) 299-9928</a>
               </div>
               <div className="flex items-center gap-2 text-gray-400">
                 <Globe className="w-4 h-4 text-[#00d9ff] flex-shrink-0" />

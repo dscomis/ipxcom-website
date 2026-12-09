@@ -49,7 +49,8 @@
   };
   const showCaption = (lang) => {
     trackEls.forEach((track) => {
-      if (track.track) track.track.mode = track.srclang === lang ? 'showing' : 'disabled';
+      // Subtitles stay off by default; the chosen language is ready in the player's CC menu.
+      if (track.track) track.track.mode = track.srclang === lang ? 'hidden' : 'disabled';
     });
   };
   const captureSnapshot = () => ({
