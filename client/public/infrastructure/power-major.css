@@ -1,0 +1,126 @@
+/* IPXCOM Power: major section on /infrastructure/ (Dec 8 2026) */
+.ipx-power{--pw:#ffb627;--pw-dim:rgba(255,182,39,.35);border-top:1px solid var(--line);background:linear-gradient(180deg,#0f1419 0%,#10171e 100%)}
+.ipx-power .chapter>span:first-child{color:var(--pw);border-color:var(--pw-dim)}
+.ipx-power .eyebrow{color:var(--pw)}
+.ipx-power .signal{background:var(--pw);box-shadow:0 0 12px rgba(255,182,39,.4)}
+.ipx-power h2 span,.ipx-power h3 span{color:var(--pw)}
+.ipx-power .section-heading>p{color:#b7c2cc}
+
+/* stats */
+.pw-stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);margin-bottom:72px}
+.pw-stats>div{padding:26px 24px;background:#121a22}
+.pw-stats>div+div{border-left:1px solid var(--line)}
+.pw-stats b{display:block;font-family:var(--display);font-size:clamp(26px,2.6vw,36px);letter-spacing:-.03em;color:var(--white);line-height:1.1}
+.pw-stats b small{font-size:.5em;color:var(--pw);margin-left:4px;letter-spacing:0}
+.pw-stats span{display:block;font-size:13px;line-height:1.5;color:#a4adb7;margin-top:10px}
+.pw-stats em{display:block;font-style:normal;font-family:var(--mono);font-size:9px;letter-spacing:1px;color:#6f8192;margin-top:8px;text-transform:uppercase}
+
+/* sub headings inside the section */
+.pw-sub{display:flex;align-items:baseline;gap:18px;margin:0 0 26px}
+.pw-sub>span{font-family:var(--mono);font-size:10px;letter-spacing:1.6px;color:var(--pw)}
+.pw-sub h3{font-size:clamp(22px,2.2vw,30px);margin:0}
+.pw-sub h3 span{font:inherit;letter-spacing:inherit}
+.pw-block{margin-bottom:80px}
+
+/* engineering A-F */
+.pw-eng{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.pw-eng>div{padding:26px 24px 24px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:#111921}
+.pw-eng i{font-style:normal;font-family:var(--mono);font-size:11px;color:#0f1419;background:var(--pw);display:inline-block;width:24px;height:24px;text-align:center;line-height:24px;margin-bottom:14px}
+.pw-eng h4{font-family:var(--display);font-size:15px;letter-spacing:-.01em;margin:0 0 10px;color:var(--white)}
+.pw-eng p{font-size:13px;line-height:1.7;margin:0}
+
+/* systems by scale */
+.pw-scale{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.pw-card{display:flex;flex-direction:column;border:1px solid #2e3a46;background:#121a22;border-top:3px solid var(--c,#ffb627)}
+.pw-card figure{margin:0;background:#f4f6f8;height:190px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.pw-card figure img{max-height:100%;width:auto;object-fit:contain}
+.pw-card>div{padding:20px 20px 22px;flex:1;display:flex;flex-direction:column}
+.pw-tier{font-family:var(--mono);font-size:9px;letter-spacing:1.4px;color:var(--c,#ffb627);text-transform:uppercase}
+.pw-card h4{font-family:var(--display);font-size:17px;margin:8px 0 6px;color:var(--white);letter-spacing:-.01em;line-height:1.35}
+.pw-card .pw-for{font-size:12px;color:#8b98a5;margin:0 0 14px;line-height:1.5}
+.pw-card ul{list-style:none;margin:0 0 16px;padding:0;border-top:1px solid var(--line);flex:1}
+.pw-card li{font-size:12.5px;line-height:1.5;color:#c9d3dc;padding:8px 0;border-bottom:1px solid #222c36}
+.pw-card li b{color:var(--white);font-weight:500}
+.pw-card a{font-family:var(--mono);font-size:10px;letter-spacing:.6px;color:var(--c,#ffb627)}
+.pw-card a:hover{color:var(--white)}
+
+/* generation + EV */
+.pw-gen{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);border:1px solid var(--line)}
+.pw-gen>div{padding:34px 34px 30px;background:#121a22;align-self:stretch;display:flex;flex-direction:column;justify-content:center}
+.pw-gen>div+div{border-left:1px solid var(--line);padding:0;display:flex;flex-direction:column;background:#0f161d}
+.pw-gen h4{font-family:var(--display);font-size:20px;margin:6px 0 14px;color:var(--white);letter-spacing:-.02em;line-height:1.35}
+.pw-gen p{font-size:14px;line-height:1.75;margin-bottom:16px}
+.pw-fuels{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.pw-fuels span{border:1px solid var(--pw-dim);color:#ffd27a;font-family:var(--mono);font-size:9px;letter-spacing:.6px;padding:5px 9px;text-transform:uppercase}
+.pw-gen img{width:100%;height:210px;object-fit:cover;object-position:center 40%}
+.pw-gen .pw-ev{padding:26px 30px 28px}
+.pw-ev ul{display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;list-style:none;padding:0;margin:14px 0 0}
+.pw-ev li{font-size:13px;line-height:1.55;color:#b7c2cc;padding-left:14px;position:relative}
+.pw-ev li:before{content:'';position:absolute;left:0;top:7px;width:6px;height:6px;background:#36c5f0}
+.pw-ev li b{color:var(--white);font-weight:500;display:block}
+
+/* reference projects */
+.pw-projects{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.pw-proj{border:1px solid #2e3a46;background:#121a22;display:flex;flex-direction:column}
+.pw-proj img{width:100%;height:210px;object-fit:cover}
+.pw-proj>div{padding:18px 18px 20px}
+.pw-proj .pw-loc{font-family:var(--mono);font-size:9px;letter-spacing:1.3px;color:var(--pw)}
+.pw-proj h4{font-family:var(--display);font-size:16px;line-height:1.4;margin:8px 0 10px;color:var(--white);letter-spacing:-.01em}
+.pw-proj p{font-size:12.5px;line-height:1.65;margin:0 0 12px}
+.pw-proj dl{display:flex;flex-wrap:wrap;gap:6px;margin:0}
+.pw-proj dl div{border:1px solid #33414e;padding:4px 8px}
+.pw-proj dt{display:none}
+.pw-proj dd{margin:0;font-family:var(--mono);font-size:9px;color:#a9bbc9;letter-spacing:.3px}
+.pw-note{font-size:12px;line-height:1.7;color:#7e8c9a;margin:18px 0 0;max-width:900px}
+
+/* BESS questions + Spartan */
+.pw-close{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:48px;align-items:start}
+.pw-q h3{font-size:clamp(22px,2.2vw,30px);margin-bottom:12px}
+.pw-q>p{font-size:14px;line-height:1.75}
+.pw-q ol{list-style:none;counter-reset:q;padding:0;margin:20px 0 28px;border-top:1px solid var(--line)}
+.pw-q li{counter-increment:q;display:flex;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:14px;line-height:1.6;color:#d3dce4}
+.pw-q li:before{content:counter(q,decimal-leading-zero);font-family:var(--mono);font-size:11px;color:var(--pw);min-width:22px;padding-top:2px}
+.pw-actions{display:flex;flex-wrap:wrap;gap:14px}
+.pw-actions .button{background:var(--pw);border-color:var(--pw);color:#1a1205}
+.pw-actions .button:hover{background:#ffd27a;border-color:#ffd27a}
+.pw-actions .button.secondary{background:transparent;border-color:#586470;color:var(--white)}
+.pw-actions .button.secondary:hover{border-color:var(--pw);color:var(--pw);background:rgba(255,182,39,.06)}
+
+/* Spartan card (carried over) */
+.ipx-spartan{display:flex;flex-direction:column;gap:6px;border:1px solid rgba(255,255,255,.14);border-top:3px solid #4ade80;background:#121a22;padding:18px;color:#fff;text-decoration:none;transition:border-color .2s}
+.ipx-spartan:hover{border-color:#4ade80;color:#fff}
+.ipx-spartan img{width:100%;height:auto;margin-bottom:8px}
+.ipx-spartan-k{font:500 11px var(--mono);letter-spacing:2px;color:#4ade80}
+.ipx-spartan strong{font-family:var(--display);font-size:22px}
+.ipx-spartan em{font-style:normal;color:#4ade80}
+.ipx-spartan-p{font-size:14px;line-height:1.6;color:#8b98a5}
+.ipx-spartan-l{font:500 12px var(--mono);color:#4ade80;margin-top:4px}
+
+@media(max-width:1100px){
+  .pw-scale,.pw-projects{grid-template-columns:repeat(2,1fr)}
+  .pw-eng{grid-template-columns:repeat(2,1fr)}
+  .pw-stats{grid-template-columns:repeat(2,1fr)}
+  .pw-stats>div:nth-child(3){border-left:0}
+  .pw-stats>div:nth-child(n+3){border-top:1px solid var(--line)}
+}
+@media(max-width:900px){
+  .pw-gen,.pw-close{grid-template-columns:1fr}
+  .pw-gen>div+div{border-left:0;border-top:1px solid var(--line)}
+}
+@media(max-width:580px){
+  .pw-scale,.pw-projects,.pw-eng,.pw-stats{grid-template-columns:1fr}
+  .pw-stats>div+div{border-left:0;border-top:1px solid var(--line)}
+  .pw-ev ul{grid-template-columns:1fr}
+  .pw-gen>div{padding:24px 20px}
+  .pw-gen .pw-ev{padding:22px 20px}
+  .pw-block{margin-bottom:56px}
+  .pw-sub{flex-direction:column;gap:6px}
+}
+
+/* Hero link to Spartan Buildings */
+.hero-spartan{display:inline-flex;flex-direction:column;gap:4px;margin-top:22px;padding:12px 18px 12px 16px;border:1px solid rgba(74,222,128,.45);border-left:3px solid #4ade80;background:rgba(8,20,14,.72);backdrop-filter:blur(6px);color:#fff;max-width:100%}
+.hero-spartan:hover{border-color:#4ade80;background:rgba(12,32,20,.85);color:#fff}
+.hero-spartan-k{font-family:var(--mono);font-size:9px;letter-spacing:1.4px;color:#4ade80}
+.hero-spartan strong{font-family:var(--body);font-size:16px;font-weight:500}
+.hero-spartan strong span{color:#4ade80;margin-left:4px}
+@media(max-width:580px){.hero-spartan-k{font-size:8px;letter-spacing:.6px}.hero-spartan strong{font-size:14px}}
