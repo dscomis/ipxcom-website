@@ -88,8 +88,15 @@ def build():
 <p class="pp-sub">Systems integration services refined over 25 years in the world's most challenging environments.</p><div class="pp-caps">{caps}</div></section>'''
     cta = '''<section class="section shell pp-cta"><h2>Ready to add your project <span>to this record?</span></h2><p>25 years of proven performance in the world's most demanding environments. Let's discuss your mission-critical communications requirement.</p><div><a class="button" href="/contact/">Start a conversation <span aria-hidden="true">→</span></a> <a class="button secondary" href="tel:+17132999928">Call 713-299-9928</a> <a class="pp-lib" href="/library/">Past-performance papers in the Engineering Library →</a></div></section>'''
     jump = '<nav class="shell pp-jump" aria-label="On this page"><a href="#northrop-grumman-award">Northrop Grumman award</a><a href="#timeline">25-year timeline</a><a href="#projects">Signature projects</a><a href="#clients">Organizations served</a><a href="#footprint">Global footprint</a><a href="#capabilities">Capabilities</a></nav>'
-    main = bc.intro("EST. 2001 · 25 YEARS OF MISSION-CRITICAL OPERATIONS", 'Past<br/><span>Performance.</span>',
-                    "From Baghdad reconstruction to SpaceX telemetry in Gabon, from UN nuclear-test monitoring to Lagos emergency services, IPXCOM has delivered mission-critical communications in the world's most demanding environments for over 25 years.") + \
+    hero = bc.intro("EST. 2001 · 25 YEARS OF MISSION-CRITICAL OPERATIONS", 'Past<br/><span>Performance.</span>',
+                    "From Baghdad reconstruction to SpaceX telemetry in Gabon, from UN nuclear-test monitoring to Lagos emergency services, IPXCOM has delivered mission-critical communications in the world's most demanding environments for over 25 years.")
+    feature = ('<a class="pp-feature" href="#lambda-energy"><span class="pp-feature-k">FEATURED PROJECT</span>'
+               '<strong>Lambda Energy Resources</strong><em>SCADA online databases</em>'
+               '<img src="/media/legacy/ipxcom-scada-online-databases.webp" alt="SCADA operations graphic" width="398" height="283"/>'
+               '<span class="pp-feature-p">After the Merit Energy acquisition, IPXCOM moved Lambda\'s SCADA monitoring, field data and operating systems into AWS-hosted online databases, and its programming team has maintained them since.</span>'
+               '<span class="pp-feature-l">Read the project →</span></a>')
+    hero = hero.replace('<section class="page-intro shell">', '<section class="page-intro shell pp-hero"><div>', 1).replace('</section>', '</div>' + feature + '</section>', 1)
+    main = hero + \
         f'<div class="shell pp-stats">{stats}</div>' + jump + award + timeline + projects + orgs + footprint + capabilities + cta
     head = bc.ld({"@context": "https://schema.org", "@graph": [bc.ORG, bc.crumbs([("Home", "/"), ("Past Performance", "/past-performance/")]),
                   {"@type": "ItemList", "name": "IPXCOM signature projects", "itemListElement": [

@@ -124,3 +124,15 @@ details p{font-size:15px;line-height:1.75}
 .pp-lib{color:var(--cyan);font:500 13px var(--mono)}
 @media(max-width:1100px){.pp-stats{grid-template-columns:repeat(3,1fr)}.pp-timeline,.pp-caps{grid-template-columns:1fr 1fr}.pp-fps{grid-template-columns:1fr 1fr}}
 @media(max-width:760px){.pp-stats{grid-template-columns:1fr 1fr}.pp-award,.pp-cards,.pp-timeline,.pp-caps,.pp-fps{grid-template-columns:1fr}}
+/* Past Performance hero feature (Dec 8) */
+.pp-hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:48px;align-items:center}
+.pp-feature{display:flex;flex-direction:column;gap:6px;border:1px solid var(--line);border-top:3px solid #22c7e0;background:#121a22;padding:20px;color:var(--white);text-decoration:none;transition:border-color .2s}
+.pp-feature:hover{border-color:#22c7e0}
+.pp-feature-k{font:500 11px var(--mono);letter-spacing:2px;color:#22c7e0}
+.pp-feature strong{font-family:var(--display);font-size:22px;line-height:1.2}
+.pp-feature em{font-style:normal;color:#22c7e0;font-size:17px}
+.pp-feature img{width:100%;height:auto;margin:8px 0;border:1px solid rgba(34,199,224,.3)}
+.pp-feature-p{font-size:14px;line-height:1.6;color:var(--muted)}
+.pp-feature-l{font:500 12px var(--mono);color:#22c7e0;margin-top:4px}
+@media(max-width:900px){.pp-hero{grid-template-columns:1fr}}
+.pp-feature img{max-height:190px;object-fit:cover}.pp-hero{padding-bottom:28px}

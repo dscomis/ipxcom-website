@@ -13,7 +13,7 @@ PUB = os.path.join(ROOT, "client", "public")
 SITE = "https://www.ipxcom.com"
 DATE = "2026-12-06"
 DATE_H = "December 6, 2026"
-V = "content-20261208"
+V = "content-20261208b"
 docs = json.load(open(os.path.join(ROOT, "content", "eng-library", "docs.json")))
 CATS = ["AI & Cyber Security", "SCADA & Monitoring", "Field Communications", "Inspection & Mapping",
         "Security & Site Awareness", "AI & Operational Data", "Systems Integration", "Local Workforce & Support", "Past Performance"]
