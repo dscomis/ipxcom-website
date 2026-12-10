@@ -169,7 +169,7 @@ export default function SpartanMock() {
           {/* Hero text */}
           <div style={{ marginBottom: '2.5rem' }}>
             <div style={{ display: 'inline-block', background: 'rgba(0,217,255,0.08)', border: '1px solid rgba(0,217,255,0.3)', padding: '0.35rem 1rem', marginBottom: '1.25rem' }}>
-              <span style={{ fontFamily: 'Fira Code, monospace', color: '#00d9ff', fontSize: '0.65rem', letterSpacing: '0.2em', textTransform: 'uppercase' }}>SPARTAN BUILDINGS × IPXCOM × SUNPAL</span>
+              <span style={{ fontFamily: 'Fira Code, monospace', color: '#00d9ff', fontSize: '0.65rem', letterSpacing: '0.2em', textTransform: 'uppercase' }}>SPARTAN BUILDINGS × IPXCOM PARTNERS</span>
             </div>
             <h1 style={{ fontFamily: 'Orbitron, sans-serif', color: '#ffffff', fontSize: 'clamp(1.8rem,5vw,3.2rem)', fontWeight: 900, lineHeight: 1.15, letterSpacing: '0.04em', textTransform: 'uppercase', marginBottom: '1rem' }}>
               LEED-CERTIFIED<br />
@@ -177,7 +177,7 @@ export default function SpartanMock() {
               BUILT TO LAST
             </h1>
             <p style={{ color: '#94a3b8', fontSize: 'clamp(0.9rem,2vw,1.05rem)', lineHeight: 1.75, maxWidth: 680, marginBottom: '1.5rem' }}>
-              Spartan Buildings delivers the world's most sustainable data center infrastructure — LEED-certified SIP shells powered by Solar, Battery Storage, Hydro, Wind, and Gas Turbine hybrid microgrids. Built with low-power server architecture by design. Deployed globally through the IPXCOM operational network and Sunpal renewable energy supply chain.
+              Spartan Buildings delivers the world's most sustainable data center infrastructure — LEED-certified SIP shells powered by Solar, Battery Storage, Hydro, Wind, and Gas Turbine hybrid microgrids. Built with low-power server architecture by design. Deployed globally through the IPXCOM operational network and IPXCOM Partners renewable energy supply chain.
             </p>
             <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>
               {[
@@ -225,9 +225,9 @@ export default function SpartanMock() {
       </section>
 
       {/* ══════════════════════════════════════════════════════════════════════
-          SECTION 02 — POWER STACK: IPXCOM × SUNPAL
+          SECTION 02 — POWER STACK: IPXCOM PARTNERS
       ══════════════════════════════════════════════════════════════════════ */}
-      <SectionBar index="SB-02" label="IPXCOM × SUNPAL POWER STACK" sub="Hybrid Renewable Energy for Data Centers" />
+      <SectionBar index="SB-02" label="IPXCOM PARTNERS POWER STACK" sub="Hybrid Renewable Energy for Data Centers" />
       <section style={{ background: '#080c10', padding: 'clamp(2.5rem,5vw,4rem) 0' }}>
         <div style={{ maxWidth: 1280, margin: '0 auto', padding: '0 1.5rem' }}>
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '2rem', marginBottom: '2.5rem' }} className="grid-cols-1 md:grid-cols-2">
@@ -237,14 +237,14 @@ export default function SpartanMock() {
                 ZERO-COMPROMISE ENERGY<br /><span style={{ color: '#00d9ff' }}>FOR MISSION-CRITICAL COMPUTE</span>
               </h2>
               <p style={{ color: '#94a3b8', fontSize: '0.9rem', lineHeight: 1.75, marginBottom: '1.25rem' }}>
-                The IPXCOM and Sunpal partnership delivers a fully integrated renewable power stack for Spartan Green Data Centers. From utility-scale solar arrays and LiFePO4 battery banks to micro-hydro turbines, wind generation, and gas turbine backup — every data center is engineered for 99.999% uptime with a net-zero carbon footprint.
+                IPXCOM and IPXCOM Partners deliver a fully integrated renewable power stack for Spartan Green Data Centers. From utility-scale solar arrays and LiFePO4 battery banks to micro-hydro turbines, wind generation, and gas turbine backup — every data center is engineered for 99.999% uptime with a net-zero carbon footprint.
               </p>
               <p style={{ color: '#94a3b8', fontSize: '0.9rem', lineHeight: 1.75 }}>
-                Sunpal's 700W–720W bifacial N-Type TOPCon solar panels (22–24% efficiency) combined with containerized BESS (500 kWh – 10 MWh) provide the primary generation layer. IPXCOM's SCADA integration delivers real-time energy visibility, demand response, and predictive maintenance across all power sources.
+                IPXCOM Partners' 700W–720W bifacial N-Type TOPCon solar panels (22–24% efficiency) combined with containerized BESS (500 kWh – 10 MWh) provide the primary generation layer. IPXCOM's SCADA integration delivers real-time energy visibility, demand response, and predictive maintenance across all power sources.
               </p>
             </div>
             <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0.75rem', alignContent: 'start' }}>
-              <StatBox value="700W" label="Sunpal Panel Output" color="#ffb627" />
+              <StatBox value="700W" label="Partner Panel Output" color="#ffb627" />
               <StatBox value="24%" label="Panel Efficiency" color="#22c55e" />
               <StatBox value="10 MWh" label="Max BESS Capacity" color="#00d9ff" />
               <StatBox value="99.9%" label="MPPT Efficiency" color="#a78bfa" />
@@ -253,7 +253,7 @@ export default function SpartanMock() {
 
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(200px,1fr))', gap: '1rem' }}>
             <PowerCard icon={Sun} title="Solar PV Arrays" color="#ffb627"
-              desc="Sunpal 700W–720W bifacial dual-glass panels. 22–24% efficiency, 25-year performance warranty. Roof-mount, ground-mount, and carport configurations." />
+              desc="IPXCOM Partners 700W–720W bifacial dual-glass panels. 22–24% efficiency, 25-year performance warranty. Roof-mount, ground-mount, and carport configurations." />
             <PowerCard icon={Battery} title="Battery Storage (BESS)" color="#00d9ff"
               desc="LiFePO4 containerized systems from 500 kWh to 10 MWh. 6,000+ cycle life, zero thermal runaway, integrated BMS with SCADA telemetry." />
             <PowerCard icon={Droplets} title="Micro-Hydro" color="#38bdf8"
@@ -511,14 +511,14 @@ export default function SpartanMock() {
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
           <FAQ q="What is a LEED-certified Green Data Center?"
             a="A LEED (Leadership in Energy and Environmental Design) certified data center meets rigorous standards for energy efficiency, water conservation, sustainable materials, and indoor environmental quality. Spartan Green Data Centers target LEED Gold or Platinum certification by combining SIP building envelopes, renewable energy microgrids, low-power server architectures, and water-efficient cooling systems." />
-          <FAQ q="How does the IPXCOM × Sunpal power stack work?"
-            a="IPXCOM provides the operational infrastructure and SCADA integration layer, while Sunpal supplies the solar panels, battery storage, and renewable energy hardware. Together they form a fully integrated hybrid microgrid — Solar PV arrays charge LiFePO4 battery banks, with micro-hydro, wind, and gas turbine backup ensuring 99.999% uptime. IPXCOM's monitoring platform provides real-time visibility across all energy sources." />
+          <FAQ q="How does the IPXCOM Partners power stack work?"
+            a="IPXCOM provides the operational infrastructure and SCADA integration layer, while IPXCOM Partners supply the solar panels, battery storage, and renewable energy hardware. Together they form a fully integrated hybrid microgrid — Solar PV arrays charge LiFePO4 battery banks, with micro-hydro, wind, and gas turbine backup ensuring 99.999% uptime. IPXCOM's monitoring platform provides real-time visibility across all energy sources." />
           <FAQ q="What are SIP panels and why use them for data centers?"
             a="Structural Insulated Panels (SIPs) are factory-manufactured building panels consisting of a rigid foam core bonded between two structural facings. For data centers, SIPs provide superior thermal insulation (R-30 to R-50), rapid deployment (complete shell in 48–72 hours), hurricane-rated structural performance, and integrated conduit pathways for power and fiber. They dramatically reduce both construction time and long-term HVAC energy costs." />
           <FAQ q="What is PUE and what does Spartan target?"
             a="Power Usage Effectiveness (PUE) is the ratio of total data center energy to IT equipment energy. The global average is 1.58. Spartan Green Data Centers target PUE below 1.3 through liquid cooling, optimized airflow management, and AI-driven workload scheduling that aligns compute demand with peak renewable generation periods." />
           <FAQ q="Can Spartan build a data center in a remote or off-grid location?"
-            a="Yes — this is Spartan's core competency. The SIP rapid-build system ships anywhere in the world. The IPXCOM × Sunpal hybrid microgrid provides fully off-grid power. IPXCOM's global operational network (100+ countries) handles logistics, installation, and ongoing maintenance. Remote and frontier market deployments are a specialty." />
+            a="Yes — this is Spartan's core competency. The SIP rapid-build system ships anywhere in the world. The IPXCOM Partners hybrid microgrid provides fully off-grid power. IPXCOM's global operational network (100+ countries) handles logistics, installation, and ongoing maintenance. Remote and frontier market deployments are a specialty." />
           <FAQ q="What smart building technologies are integrated?"
             a="Every Spartan building includes: Building Management System (BMS) for HVAC, lighting, and access control; IoT sensor networks for environmental monitoring; SCADA integration for energy management; home/building automation for residential projects; and IPXCOM's remote monitoring platform for 24/7 operational visibility. All systems are pre-wired during SIP panel installation." />
         </div>

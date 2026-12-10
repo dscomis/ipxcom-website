@@ -1,0 +1,65 @@
+/* Infrastructure branch, rebuilt from the IPXCOM_INFRA_12-06 deck (Dec 10, 2026) */
+
+/* Global Manpower award (deck slide 7) */
+.gm-award{padding:72px 0;border-top:1px solid rgba(255,255,255,.08);background:#0d1318}
+.gm-award-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:48px;align-items:center}
+.gm-award .gm-label{font-family:"Fira Code",monospace;font-size:12px;letter-spacing:2px;color:#36c5f0;margin:0 0 12px}
+.gm-award h2{font-family:Orbitron,sans-serif;font-size:clamp(26px,3vw,42px);line-height:1.15;margin:0 0 18px;color:#fff}
+.gm-award p{color:#b8c8d2;line-height:1.7;margin:0 0 14px}
+.gm-award p a{color:#36c5f0}
+.gm-award .gm-close{font-family:"Fira Code",monospace;color:#7fe0a0;font-size:14px}
+.gm-award small{display:block;color:#7a8a94;font-size:12px;margin-top:14px}
+.gm-award figure{margin:0;border:1px solid rgba(255,255,255,.12);background:#111a21;padding:14px}
+.gm-award figure img{display:block;width:100%;height:auto}
+.gm-award figcaption{font-family:"Fira Code",monospace;font-size:11px;letter-spacing:1.5px;color:#7a8a94;margin-top:10px;text-transform:uppercase}
+
+/* Reconstruction solutions grid (deck slides 8-9) */
+.rs-section{padding:0 0 80px}
+.rs-wrap{border:1px solid rgba(54,197,240,.35);background:#0f161c}
+.rs-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:10px 40px;padding:26px 30px;border-bottom:1px solid rgba(255,255,255,.1)}
+.rs-head h2{grid-column:1/-1;font-family:Orbitron,sans-serif;font-size:clamp(20px,2vw,26px);color:#36c5f0;margin:0 0 6px}
+.rs-head ul{margin:0;padding-left:18px;color:#e6eef2;line-height:1.75}
+.rs-head .rs-explore{align-self:end;font-family:"Fira Code",monospace;font-size:12px;letter-spacing:1.4px;color:#36c5f0;text-transform:uppercase;white-space:nowrap}
+.rs-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.rs-card{display:flex;flex-direction:column;gap:12px;padding:24px 26px;border-top:3px solid var(--c,#36c5f0);border-right:1px solid rgba(255,255,255,.08);border-bottom:1px solid rgba(255,255,255,.08);background:#111a21}
+.rs-card:nth-child(3n){border-right:0}
+.rs-card h3{font-family:Roboto,sans-serif;font-size:15px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:#fff;margin:0}
+.rs-card h3::before{content:"▪ ";color:var(--c,#36c5f0)}
+.rs-card p{font-family:"Fira Code",monospace;font-size:13px;line-height:1.65;color:#aebcc5;margin:0}
+.rs-card .rs-out{color:var(--c,#36c5f0)}
+.rs-card ul{margin:0;padding-left:18px;color:#e6eef2;font-size:14px;line-height:1.6}
+.rs-card a{margin-top:auto;font-family:"Fira Code",monospace;font-size:11px;letter-spacing:1.4px;text-transform:uppercase;color:#9fb0ba}
+.rs-card a:hover{color:#fff}
+.rs-card.rs-first{background:#0b2530}
+.rs-card.rs-first h3{color:#36c5f0}
+.rs-more{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid rgba(255,255,255,.12)}
+.rs-more>div{padding:24px 26px;background:#05080a;border-right:1px solid rgba(255,255,255,.08)}
+.rs-more>div:last-child{border-right:0}
+.rs-more h3{font-family:Roboto,sans-serif;font-size:15px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:#36c5f0;margin:0 0 12px}
+.rs-more ul{margin:0 0 14px;padding-left:18px;color:#e6eef2;font-size:14px;line-height:1.7}
+.rs-more a{font-family:"Fira Code",monospace;font-size:11px;letter-spacing:1.4px;text-transform:uppercase;color:#9fb0ba}
+@media(max-width:980px){.rs-grid,.rs-more{grid-template-columns:repeat(2,minmax(0,1fr))}.rs-card:nth-child(3n){border-right:1px solid rgba(255,255,255,.08)}.rs-card:nth-child(2n){border-right:0}.rs-head{grid-template-columns:1fr}}
+@media(max-width:640px){.rs-grid,.rs-more,.gm-award-grid{grid-template-columns:1fr}.rs-card{border-right:0!important}.rs-more>div{border-right:0;border-bottom:1px solid rgba(255,255,255,.08)}}
+
+/* Globe intro line (deck slide 11) */
+.globe-intro{max-width:1100px;margin:0 auto 34px;padding:22px 28px;background:#05080a;text-align:center;color:#36c5f0;font-weight:700;font-size:clamp(16px,1.5vw,19px);line-height:1.6}
+
+/* Network diagram: the deck keeps the diagram and drops the cards and panels under it (slide 14) */
+#ipxcom-live-network .techs,
+#ipxcom-live-network .mobile-solution-list,
+#ipxcom-live-network .swipe,
+#ipxcom-live-network .solution-detail,
+#ipxcom-live-network .note,
+#ipxcom-live-network .journey-actions,
+#ipxcom-live-network .journey-outro,
+#ipxcom-live-network .scope-note,
+#ipxcom-live-network .section-actions{display:none!important}
+
+/* One Power slide (deck slides 17-18) */
+.pw-one{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px;align-items:start}
+.pw-index{list-style:none;margin:26px 0 0;padding:0;border-top:1px solid rgba(255,255,255,.1)}
+.pw-index li{border-bottom:1px solid rgba(255,255,255,.1)}
+.pw-index a{display:flex;justify-content:space-between;gap:16px;padding:15px 4px;color:#fff;text-decoration:none}
+.pw-index a span{font-family:"Fira Code",monospace;font-size:12px;color:#ffb627;letter-spacing:1.2px}
+.pw-index a:hover{color:#ffb627}
+@media(max-width:900px){.pw-one{grid-template-columns:1fr}}

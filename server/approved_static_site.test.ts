@@ -124,13 +124,14 @@ describe("approved IPXCOM globe site", () => {
   });
 
   it("integrates the final click-to-play introduction with six localized videos and caption tracks", () => {
-    // Trimmed Dec 6: the introduction video plays on the homepage, not again on /infrastructure/.
-    expect(root).not.toContain('id="ipxcom-introduction"');
+    // Dec 10 deck (IPXCOM_INFRA_12-06): the Infrastructure branch opens with the introduction video.
+    expect(root).toContain('id="ipxcom-introduction"');
+    expect(root.indexOf('id="ipxcom-introduction"')).toBeLessThan(root.indexOf('id="hero"'));
     expect(home).toContain('id="ipxcom-intro-video"');
     expect(home).toContain('controls=""');
     expect(home).toContain('playsinline=""');
     expect(home).toContain('preload="metadata"');
-    expect(home).toContain('poster="/media/ipxcom-intro-poster-20261113_ba67df88.jpg"');
+    expect(home).toContain('poster="/media/ipxcom-intro-poster-clean-20261210.jpg"');
     for (const [lang, label] of [["en", "English"], ["es", "Español"], ["ar", "العربية"], ["ru", "Русский"], ["fr", "Français"], ["zh", "中文（简体）"]]) {
       expect(home).toContain(`srclang="${lang}"`);
       expect(home).toContain(`label="${label}"`);
@@ -241,14 +242,15 @@ describe("approved IPXCOM globe site", () => {
   });
 
   it("connects the VSAT parent stop to its detail branch and the recovery overview", () => {
-    // Trimmed Dec 6: VSAT heading, then the live network, then links to the detail pages.
+    // Dec 10 deck: globe, VSAT detail, the live network, then the solutions list.
     const vsat = root.indexOf('id="vsat"');
+    const vsatDetail = root.indexOf('id="vsat-details"');
     const overview = root.indexOf('id="ipxcom-live-network"');
-    const nextSection = root.indexOf('class="shell trim-links"');
+    const nextSection = root.indexOf('id="solutions"');
     expect(vsat).toBeGreaterThanOrEqual(0);
-    expect(overview).toBeGreaterThan(vsat);
+    expect(vsatDetail).toBeGreaterThan(vsat);
+    expect(overview).toBeGreaterThan(vsatDetail);
     expect(nextSection).toBeGreaterThan(overview);
-    expect(root).not.toContain('id="solutions"');
     expect(root).toContain('href="/solutions/"');
     for (const route of ["/solutions/", "/library/", "/past-performance/", "/contact/"]) expect(root).toContain(`href="${route}"`);
     expect(root).toContain('id="ipxnet-title"');
@@ -296,9 +298,10 @@ describe("approved IPXCOM globe site", () => {
   });
 
   it("adds the Global Manpower repair-and-restore continuation without creating a new main stop", () => {
-    // Trim level 2 (Dec 6): the six-step workflow appeared three times; the
-    // interactive Global Manpower architecture now carries it alone.
-    expect(root).not.toContain('id="manpower-continuation"');
+    // Dec 10 deck: the award section, then the repair-and-restore strip above the solutions grid.
+    expect(root).toContain('id="global-manpower"');
+    expect(root.indexOf('id="manpower-continuation"')).toBeGreaterThan(root.indexOf('id="global-manpower"'));
+    expect(root.indexOf('id="reconstruction-solutions"')).toBeGreaterThan(root.indexOf('id="manpower-continuation"'));
     expect(root).not.toContain('id="recovery-workflow"');
     expect(root).not.toContain('id="past-performance"');
     expect(root).toContain('href="/past-performance/"');
@@ -334,7 +337,7 @@ describe("approved IPXCOM globe site", () => {
     expect(root).toContain('src="/ipxcom-rescue-aerial-20261119.png"');
     expect(root).toContain('href="/rescue/"');
     expect(root).toContain('IPXCOM to the Rescue.');
-    // Trimmed Dec 6: one closing "Start with the site." call to action instead of two.
+    // Dec 10: one closing "Start with the site." call to action only.
     expect(root).not.toContain('id="ipxcom-site-start"');
     expect(root.match(/Start with\s*(?:<[^>]+>\s*)*the site\./g)).toHaveLength(1);
     expect(root).toContain('href="/contact/"');
@@ -347,7 +350,7 @@ describe("approved IPXCOM globe site", () => {
     expect(root).toContain('src="/media/slide8-field-technicians_e9eca5f9.png"');
     expect(root).toContain('alt="Field technicians servicing communications systems at desert, mountain, and industrial sites"');
     expect(root).not.toContain('41fd25f10b-field_4ab44f1b_7ab16563.webp');
-    expect(root).toContain('Built to work.<br/><span>Supported to last.</span>');
+    expect(root).toContain('Field experience.<br/><span>Relevant to the mission.</span>');
     expect(root).toContain('href="/solutions/#local-workforce-lifecycle-support"');
     expect(updateCss).toContain('slide8-field-technicians');
     expect(root).toContain('update.css?v=global-manpower-flow-20261120');
