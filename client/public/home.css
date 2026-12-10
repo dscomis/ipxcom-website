@@ -64,3 +64,8 @@
 .hm-list li{position:relative;padding:9px 0 9px 22px;border-top:1px solid rgba(120,200,255,.12);font-family:var(--body);font-size:clamp(14px,1.25vw,16px);font-weight:500;letter-spacing:1.2px;text-transform:uppercase;color:#e8f1f6}
 .hm-list li:last-child{border-bottom:1px solid rgba(120,200,255,.12)}
 .hm-list li:before{content:"";position:absolute;left:2px;top:50%;width:7px;height:7px;margin-top:-3.5px;background:var(--cyan);box-shadow:0 0 8px rgba(0,217,255,.6)}
+
+/* Path links above each homepage video (Dec 10) */
+.hm-pathlink{display:flex;justify-content:center;align-items:center;gap:10px;padding:14px 20px;font-family:var(--display);font-size:clamp(18px,1.7vw,22px);color:var(--white);text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px;background:#0d1318;border-bottom:1px solid var(--line)}
+.hm-pathlink span{color:var(--cyan);text-decoration:none}
+.hm-pathlink:hover,.hm-pathlink:focus-visible{color:var(--cyan);background:#0e2027}
