@@ -337,9 +337,9 @@ describe("approved IPXCOM globe site", () => {
     expect(root).toContain('src="/ipxcom-rescue-aerial-20261119.png"');
     expect(root).toContain('href="/rescue/"');
     expect(root).toContain('IPXCOM to the Rescue.');
-    // Dec 10 deck: "Start with the site." after Field experience and again at the close.
-    expect(root).toContain('id="ipxcom-site-start"');
-    expect(root.match(/Start with\s*(?:<[^>]+>\s*)*the site\./g)).toHaveLength(2);
+    // Dec 10: one closing "Start with the site." call to action only.
+    expect(root).not.toContain('id="ipxcom-site-start"');
+    expect(root.match(/Start with\s*(?:<[^>]+>\s*)*the site\./g)).toHaveLength(1);
     expect(root).toContain('href="/contact/"');
     expect(root).not.toContain("Supporting oil and gas, military, and Fortune 100 operations in 100 countries—24/7/365.");
     expect(updateCss).toContain(".hero-split");
